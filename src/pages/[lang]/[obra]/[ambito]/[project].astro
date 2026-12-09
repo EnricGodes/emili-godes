@@ -1,7 +1,7 @@
 ---
 import Base from '../../../../layouts/Base.astro';
 import UiJson from '../../../../components/UiJson.astro';
-import { LOCALES, useT, pageSlug, type Lang } from '../../../../i18n';
+import { LOCALES, useT, pageSlug, pagePath, type Lang, type PageId } from '../../../../i18n';
 import { catalog, useCatalogText, ambitoUrlSlug, projectUrlSlug, ambitoPath, projectPath, projectAlternates, isProjectIndexable, photoUrl, thumbUrl, type Project, obraPath, explorerUrl } from '../../../../lib/catalog';
 import { breadcrumb, imageGallery } from '../../../../lib/schema';
 
@@ -31,6 +31,9 @@ const path = projectPath(lang, ambitoKey, p.slug).slice(4);
 const alternates = projectAlternates(ambitoKey, p.slug);
 const url = base + path;
 const indexable = isProjectIndexable(p, ambitoKey);
+/** Series con una página editorial propia (reconstrucción de álbum, exposición…). */
+const EDITORIAL: Record<string, PageId> = { 'fotografia_artistica/exposicion-de-la-luz': 'exposicion_luz' };
+const editorial = EDITORIAL[`${ambitoKey}/${p.slug}`];
 const metaBits = [place, p.fecha].filter(Boolean).join(', ');
 const title = t('seo.project.title', { name });
 const description = p.count === 1
@@ -102,6 +105,7 @@ const crumbs = breadcrumb([
           </ul>
           <div class="eg-projactions">
             <a class="eg-btn eg-btn--outline eg-btn--sm" href={explorerUrl(lang, ambitoKey, p.slug)}>{t('obra.openExplorer')}</a>
+            {editorial && <a class="eg-btn eg-btn--sm" href={pagePath(lang, editorial)}>{t('exposicion_luz.022')}</a>}
           </div>
       </div>
     </div>

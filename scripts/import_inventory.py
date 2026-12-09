@@ -69,6 +69,7 @@ FOLDER = {
     "Museo Universidad de Navarra": ["Museo Universidad de Navarra/imagenes"],
     "Arxiu Fotogràfic de Barcelona": ["Arxiu Fotogràfic de Barcelona"],
     "Colección Carles Sindreu": ["Coleccion Carles Sindreu"],
+    "Archivo Ángel Arrúe Astiazarán": ["Archivo Angel Arrue"],
 }
 
 # categoría (ES, tal cual en el Excel) → (slug de ámbito, ES, CA)

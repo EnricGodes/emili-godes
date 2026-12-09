@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-21 09:29:08",
+ "generated_at": "2026-12-09 21:38:03",
  "ambito_order": [
   "foto_fija_cine",
   "fotografia_industrial",
+  "fotografia_artistica",
   "fotografia_familiar",
   "reportajes_urbanos_documentales",
-  "fotografia_artistica",
   "ciencia_medicina",
   "arquitectura_instalaciones",
   "publicidad",
@@ -2079,7 +2079,7 @@
    ]
   },
   "fotografia_artistica": {
-   "count": 129,
+   "count": 142,
    "decades": [
     "1920",
     "1930",
@@ -2087,6 +2087,7 @@
     "1950"
    ],
    "fondos": [
+    "archivo-angel-arrue-astiazaran",
     "coleccion-carles-sindreu",
     "iefc",
     "mnac",
@@ -2665,6 +2666,215 @@
      ]
     },
     {
+     "slug": "exposicion-de-la-luz",
+     "name": "project.fotografia_artistica.exposicion-de-la-luz",
+     "lugar": "place.9bf3a19bb61e",
+     "fecha": "1929",
+     "year": 1929,
+     "decada": "1920",
+     "count": 16,
+     "cover": "24_8018_exposicion_de_la_luz.jpg",
+     "fondos": [
+      "archivo-angel-arrue-astiazaran",
+      "iefc",
+      "museo-universidad-de-navarra"
+     ],
+     "photos": [
+      {
+       "orig": "24_8018_exposicion_de_la_luz.jpg",
+       "file": "24_8018_exposicion_de_la_luz.jpg",
+       "w": 709,
+       "h": 534,
+       "desc": "c1494b88b671",
+       "fecha": "1929",
+       "lugar": "",
+       "categoria": "fotografia_artistica",
+       "fondo": "museo-universidad-de-navarra",
+       "decada": "1920"
+      },
+      {
+       "orig": "ACP-23-596.jpg",
+       "file": "ACP-23-596.jpg",
+       "w": 1000,
+       "h": 747,
+       "desc": "03e156085d3f",
+       "fecha": "1929",
+       "lugar": "place.122a417e6dce",
+       "categoria": "fotografia_artistica",
+       "fondo": "iefc",
+       "decada": "1920"
+      },
+      {
+       "orig": "ACP-23-597.jpg",
+       "file": "ACP-23-597.jpg",
+       "w": 1000,
+       "h": 768,
+       "desc": "218a0e1b91cb",
+       "fecha": "1929",
+       "lugar": "place.122a417e6dce",
+       "categoria": "fotografia_artistica",
+       "fondo": "iefc",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-01.jpg",
+       "file": "arrue-1929-01.jpg",
+       "w": 964,
+       "h": 654,
+       "desc": "f9fbcd25d04c",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-03.jpg",
+       "file": "arrue-1929-03.jpg",
+       "w": 628,
+       "h": 892,
+       "desc": "c8038050bf8c",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-10.jpg",
+       "file": "arrue-1929-10.jpg",
+       "w": 946,
+       "h": 653,
+       "desc": "d4734c8ee73f",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-13.jpg",
+       "file": "arrue-1929-13.jpg",
+       "w": 1000,
+       "h": 610,
+       "desc": "7226ab31286d",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-16.jpg",
+       "file": "arrue-1929-16.jpg",
+       "w": 993,
+       "h": 700,
+       "desc": "50db6d69af7b",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-20.jpg",
+       "file": "arrue-1929-20.jpg",
+       "w": 1000,
+       "h": 685,
+       "desc": "9a2403fc7b88",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-24.jpg",
+       "file": "arrue-1929-24.jpg",
+       "w": 967,
+       "h": 665,
+       "desc": "04829549d686",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-32.jpg",
+       "file": "arrue-1929-32.jpg",
+       "w": 683,
+       "h": 993,
+       "desc": "6830ec6639e5",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-45.jpg",
+       "file": "arrue-1929-45.jpg",
+       "w": 853,
+       "h": 662,
+       "desc": "1529be5a6be9",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-51.jpg",
+       "file": "arrue-1929-51.jpg",
+       "w": 940,
+       "h": 667,
+       "desc": "4d947d1ce8db",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-55.jpg",
+       "file": "arrue-1929-55.jpg",
+       "w": 996,
+       "h": 695,
+       "desc": "9e5888da568a",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-57.jpg",
+       "file": "arrue-1929-57.jpg",
+       "w": 931,
+       "h": 673,
+       "desc": "16c77ff55326",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      },
+      {
+       "orig": "arrue-1929-58.jpg",
+       "file": "arrue-1929-58.jpg",
+       "w": 962,
+       "h": 742,
+       "desc": "a005d28ba3fd",
+       "fecha": "1929",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_artistica",
+       "fondo": "archivo-angel-arrue-astiazaran",
+       "decada": "1920"
+      }
+     ]
+    },
+    {
      "slug": "serie-de-navidad",
      "name": "project.fotografia_artistica.serie-de-navidad",
      "lugar": "place.43e8e3fdae11",
@@ -2796,58 +3006,6 @@
        "categoria": "fotografia_artistica",
        "fondo": "iefc",
        "decada": "1940"
-      }
-     ]
-    },
-    {
-     "slug": "exposicion-de-la-luz",
-     "name": "project.fotografia_artistica.exposicion-de-la-luz",
-     "lugar": "place.122a417e6dce",
-     "fecha": "1929",
-     "year": 1929,
-     "decada": "1920",
-     "count": 3,
-     "cover": "24_8018_exposicion_de_la_luz.jpg",
-     "fondos": [
-      "iefc",
-      "museo-universidad-de-navarra"
-     ],
-     "photos": [
-      {
-       "orig": "24_8018_exposicion_de_la_luz.jpg",
-       "file": "24_8018_exposicion_de_la_luz.jpg",
-       "w": 709,
-       "h": 534,
-       "desc": "c1494b88b671",
-       "fecha": "1929",
-       "lugar": "",
-       "categoria": "fotografia_artistica",
-       "fondo": "museo-universidad-de-navarra",
-       "decada": "1920"
-      },
-      {
-       "orig": "ACP-23-596.jpg",
-       "file": "ACP-23-596.jpg",
-       "w": 1000,
-       "h": 747,
-       "desc": "03e156085d3f",
-       "fecha": "1929",
-       "lugar": "place.122a417e6dce",
-       "categoria": "fotografia_artistica",
-       "fondo": "iefc",
-       "decada": "1920"
-      },
-      {
-       "orig": "ACP-23-597.jpg",
-       "file": "ACP-23-597.jpg",
-       "w": 1000,
-       "h": 768,
-       "desc": "218a0e1b91cb",
-       "fecha": "1929",
-       "lugar": "place.122a417e6dce",
-       "categoria": "fotografia_artistica",
-       "fondo": "iefc",
-       "decada": "1920"
       }
      ]
     },
@@ -37682,9 +37840,10 @@
   "iefc",
   "museo-universidad-de-navarra",
   "mnac",
+  "archivo-angel-arrue-astiazaran",
   "museo-reina-sofia",
   "arxiu-fotografic-de-barcelona",
   "coleccion-carles-sindreu"
  ],
- "total": 2803
+ "total": 2816
 }

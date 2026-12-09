@@ -1,0 +1,142 @@
+---
+/**
+ * El álbum «La Exposición de la Luz en el Certamen Internacional de Barcelona, 1929-30» (59 fotografías,
+ * «Fotografías GODES»), conservado en el archivo de Ángel Arrúe Astiazarán y dado a conocer por el blog
+ * «Aquel Ingeniero Arrúe» (2021). Índice: src/data/exposicion-luz-1929.json (títulos originales, en castellano).
+ * Mismo patrón que Exposicion1944.astro.
+ */
+import Base from '../../layouts/Base.astro';
+import { pagePath, pageAlternates } from '../../lib/site';
+import UiJson from '../../components/UiJson.astro';
+import { useT, type Lang } from '../../i18n';
+import { catalog, useCatalogText, projectPath, photoUrl, thumbUrl, type Photo } from '../../lib/catalog';
+import { breadcrumb, article } from '../../lib/schema';
+import entradas from '../../data/exposicion-luz-1929.json';
+
+interface Entrada { n: number; orig: string; ambito?: string; project?: string; file?: string; status: 'id' | 'prob' | 'none' }
+interface Props { lang: Lang }
+const { lang } = Astro.props as Props;
+const t = useT(lang);
+const ct = useCatalogText(lang);
+const base = `/${lang}/`;
+const url = pagePath(lang, 'exposicion_luz');
+const title = t('seo.exposicion_luz.title');
+const description = t('seo.exposicion_luz.description');
+const A = '/assets/exposicion-luz-1929/';
+const SERIE = { ambito: 'fotografia_artistica', project: 'exposicion-de-la-luz' };
+const serieHref = projectPath(lang, SERIE.ambito, SERIE.project);
+
+const items = (entradas as Entrada[]).map((o) => {
+  let photo: Photo | undefined;
+  if (o.ambito && o.project && o.file) {
+    const p = catalog.ambitos[o.ambito]?.projects.find((x) => x.slug === o.project);
+    photo = p?.photos.find((ph) => ph.file === o.file);
+    if (!p || !photo) throw new Error(`exposicion-luz-1929.json: no existe ${o.ambito}/${o.project}/${o.file}`);
+  }
+  return { o, photo };
+});
+const located = items.filter((i) => i.photo);
+const serieName = ct.ambitoLabel(SERIE.ambito);
+const viewerPhotos = located.map(({ o, photo }) => ({
+  image: photoUrl(photo!.file), title: `${o.n}. ${o.orig}`, desc: ct.desc(photo!), fecha: photo!.fecha,
+  lugar: ct.placeLabel(photo!.lugar), categoria: serieName, fondo: ct.fondoLabel(photo!.fondo),
+  decada: photo!.decada !== 'sf' ? photo!.decada + 's' : '', orig: photo!.orig, theme: serieName,
+  project: { name: t('nav.exposicion_luz'), url: serieHref },
+}));
+const viewerIndex = new Map(located.map((it, i) => [it.o.n, i]));
+
+const BIBLIO = [
+  t('exposicion_luz.019'),
+  '«El álbum de la Exposición de la Luz en la Exposición Internacional de Barcelona de 1929» y «El álbum fotográfico de Exposición del Plan Nacional de Obras Hidráulicas (1934)». <em>Aquel Ingeniero Arrúe</em> (blog), 2021. <a href="https://ingenieroarrue.wordpress.com/el-album-de-la-exposicion-de-la-luz-en-la-exposicion-internacional-de-barcelona-de-1929/" rel="noopener">ingenieroarrue.wordpress.com</a>.',
+  'Ferran Boleda, Jordi (2012). «La Asociación Española de Luminotecnia (1929-1935). La utilización racional de la electricidad para la iluminación». <em>Actes d’Història de la Ciència i de la Tècnica</em>, 5 (1), pp. 51-70.',
+  'Ferran, Jordi; Nieto-Galán, Agustí (2017). «The city of electric light: Experts and users at the 1929 International Exhibition and beyond». En <em>Barcelona: An Urban History of Science and Modernity, 1888-1929</em>. Londres: Routledge.',
+  'Almonacid, Rodrigo (2020). «La “arquitectura luminosa” en España. Una aproximación hacia la primera modernidad arquitectónica española (1925-1936)». <em>Informes de la Construcción</em>, 72 (560): e364. <a href="https://doi.org/10.3989/ic.73791" rel="noopener">doi:10.3989/ic.73791</a>.',
+  'Farré Brufau, Marisol (1986). <em>Un fotógrafo catalán de la Nueva Objetividad: Emili Godes (1895-1970)</em>. Tesis de licenciatura, Universitat de Barcelona.',
+  'Foix, Laia (2014). <em>Modernidad y vanguardias fotográficas en la obra de Emili Godes</em>. Trabajo final de posgrado, ESAGED. <a href="/assets/tfg-laia-foix.pdf">PDF</a>.',
+];
+
+const jsonLd = [
+  breadcrumb([{ name: t('breadcrumb.home'), url: base }, { name: t('nav.obra'), url: pagePath(lang, 'obra') }, { name: t('nav.exposicion_luz'), url }]),
+  article(lang, { url, headline: title, description, image: A + 'portadilla.jpg' }),
+];
+---
+<Base lang={lang} title={title} description={description} path={url.slice(4)} alternates={pageAlternates('exposicion_luz')} activeNav="obra" ogType="article" ogImage={photoUrl('arrue-1929-16.jpg')} jsonLd={jsonLd}>
+  <section class="eg-section">
+    <div class="eg-container eg-container--narrow">
+      <p class="eg-kicker">{t('exposicion_luz.001')}</p>
+      <h1 class="eg-page-title">{t('exposicion_luz.002')}</h1>
+      <p class="eg-note">{t('exposicion_luz.003')}</p>
+      <div class="eg-lead" set:html={t('exposicion_luz.004')} style="margin-top:18px"></div>
+    </div>
+  </section>
+
+  <section class="eg-section eg-section--tint">
+    <div class="eg-container eg-container--narrow">
+      <h2 style="font-size:1.6rem">{t('exposicion_luz.005')}</h2>
+      <div class="eg-figs">
+        <figure class="eg-fig"><img src={A + 'tapa.jpg'} width="1168" height="793" alt={t('exposicion_luz.006')} loading="lazy" /><figcaption set:html={t('exposicion_luz.006')}></figcaption></figure>
+        <figure class="eg-fig"><img src={A + 'portadilla.jpg'} width="1200" height="787" alt={t('exposicion_luz.007')} loading="lazy" /><figcaption set:html={t('exposicion_luz.007')}></figcaption></figure>
+        <figure class="eg-fig"><img src={A + 'indice.jpg'} width="951" height="704" alt={t('exposicion_luz.008')} loading="lazy" /><figcaption set:html={t('exposicion_luz.008')}></figcaption></figure>
+        <figure class="eg-fig"><img src={A + 'sello.jpg'} width="645" height="643" alt={t('exposicion_luz.009')} loading="lazy" /><figcaption set:html={t('exposicion_luz.009')}></figcaption></figure>
+      </div>
+      <div class="eg-prose" style="margin-top:20px" set:html={t('exposicion_luz.010')}></div>
+    </div>
+  </section>
+
+  <section class="eg-section">
+    <div class="eg-container">
+      <h2 style="font-size:1.6rem">{t('exposicion_luz.011')}</h2>
+      <p class="eg-note" style="max-width:760px">{t('exposicion_luz.012')}</p>
+      <ol class="eg-expo">
+        {items.map(({ o, photo }) => (
+          <li class:list={['eg-expo__item', `is-${o.status}`]}>
+            {photo ? (
+              <button type="button" class="eg-expo__img" data-photo-index={viewerIndex.get(o.n)} aria-label={o.orig}>
+                <img src={thumbUrl(photo.file)} width={photo.w} height={photo.h} alt={o.orig} loading={o.n < 7 ? 'eager' : 'lazy'} decoding="async" />
+              </button>
+            ) : (
+              <div class="eg-expo__img eg-expo__img--empty" aria-hidden="true"><span>{o.n}</span></div>
+            )}
+            <div class="eg-expo__body">
+              <div class="eg-expo__title"><span class="eg-expo__n">{o.n}</span> {o.orig}</div>
+              {o.status === 'none' && <span class="eg-expo__status is-none">{t('exposicion_luz.013')}</span>}
+            </div>
+          </li>
+        ))}
+      </ol>
+      <p style="margin-top:22px"><a class="eg-btn eg-btn--outline eg-btn--sm" href={serieHref}>{t('exposicion_luz.021')}</a></p>
+    </div>
+  </section>
+
+  <section class="eg-section eg-section--tint">
+    <div class="eg-container eg-container--narrow">
+      <h2 style="font-size:1.6rem">{t('exposicion_luz.014')}</h2>
+      <div class="eg-prose" set:html={t('exposicion_luz.015')}></div>
+    </div>
+  </section>
+
+  <section class="eg-section">
+    <div class="eg-container eg-container--narrow">
+      <h2 style="font-size:1.6rem">{t('exposicion_luz.016')}</h2>
+      <div class="eg-prose" set:html={t('exposicion_luz.017')}></div>
+    </div>
+  </section>
+
+  <section class="eg-section eg-section--tint">
+    <div class="eg-container eg-container--narrow">
+      <h2 style="font-size:1.6rem">{t('exposicion_luz.018')}</h2>
+      <ul class="eg-biblio">
+        {BIBLIO.map((it) => <li set:html={it}></li>)}
+      </ul>
+      <p class="eg-note" style="margin-top:14px" set:html={t('exposicion_luz.020')}></p>
+      <div class="eg-related">
+        <a href={serieHref}>{t('exposicion_luz.021')}</a>
+        <a href={pagePath(lang, 'biografia')}>{t('nav.biografia')} →</a>
+        <a href={pagePath(lang, 'investigacion')}>{t('nav.investigacion')} →</a>
+      </div>
+    </div>
+  </section>
+  <UiJson lang={lang} />
+  <script is:inline type="application/json" id="eg-photos" set:html={JSON.stringify(viewerPhotos)} />
+  <script src="../../scripts/gallery.ts"></script>
+</Base>

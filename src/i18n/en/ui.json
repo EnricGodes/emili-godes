@@ -146,5 +146,9 @@
  "nav.exposicion": "The 1944 exhibition",
  "slug.exposicion": "exhibition-1944",
  "seo.exposicion.title": "The 1944 exhibition at the El Jardín gallery: “Fotografías de Emilio Godes”",
- "seo.exposicion.description": "A reconstruction of Emili Godes’s only solo exhibition in his lifetime (Barcelona, 1944–1945): the 21 photomacrographs in the original catalogue, where they are held today and which are still missing."
+ "seo.exposicion.description": "A reconstruction of Emili Godes’s only solo exhibition in his lifetime (Barcelona, 1944–1945): the 21 photomacrographs in the original catalogue, where they are held today and which are still missing.",
+ "nav.exposicion_luz": "The Light Exhibition, 1929",
+ "slug.exposicion_luz": "light-exhibition-1929",
+ "seo.exposicion_luz.title": "The Light Exhibition album (Barcelona, 1929): 59 photographs by Emili Godes",
+ "seo.exposicion_luz.description": "The album “La Exposición de la Luz en el Certamen Internacional de Barcelona”, 59 photographs credited “Fotografías GODES”: full index, located images and the commission from Martín Arrúe and Osram."
 }
