@@ -34,10 +34,13 @@ const description = t('seo.home.description');
 
   <section class="eg-section eg-section--tint">
     <div class="eg-container">
-      <div class="eg-prose">
-        <p class="eg-kicker">{t('index.007')}</p>
-        <h2>{t('index.008')}</h2>
-        <Fragment set:html={t('index.009')} />
+      <div class="eg-about">
+        <div class="eg-prose">
+          <p class="eg-kicker">{t('index.007')}</p>
+          <h2>{t('index.008')}</h2>
+          <Fragment set:html={t('index.009')} />
+        </div>
+        <img class="eg-about__seal" src="/assets/godes-sello.svg" width="498" height="558" alt="Godes Fotograf · Bertran 39" loading="lazy" decoding="async" />
       </div>
       <h3>{t('index.010')}</h3>
       <nav class="eg-anchor-nav" aria-label={t('obra.themes')}>
