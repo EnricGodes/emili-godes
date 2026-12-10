@@ -12,7 +12,7 @@ import '../styles/emili.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookieConsent from '../components/CookieConsent.astro';
-import { LOCALES, OG_LOCALES, DEFAULT_LANG, useT, type Lang } from '../i18n';
+import { LOCALES, INDEXED_LOCALES, OG_LOCALES, DEFAULT_LANG, useT, type Lang } from '../i18n';
 import { SITE_URL, SITE_NAME, GTM_ID, GSC_VERIFICATION } from '../lib/site';
 
 interface Props {
@@ -37,6 +37,7 @@ const {
 } = Astro.props;
 const altPath = (l: Lang) => (alternates ? alternates[l] : path);
 const t = useT(lang);
+const robotsNoindex = noindex || !INDEXED_LOCALES.includes(lang);
 const canonical = `${SITE_URL}/${lang}/${path}`;
 const fullTitle = path === '' || title.includes(SITE_NAME) ? title : `${title} · ${SITE_NAME}`;
 const ogImageAbs = ogImage.startsWith('http') ? ogImage : SITE_URL + ogImage;
@@ -52,9 +53,9 @@ const gtm = GTM_ID;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {LOCALES.map((l) => <link rel="alternate" hreflang={l} href={`${SITE_URL}/${l}/${altPath(l)}`} />)}
+    {INDEXED_LOCALES.map((l) => <link rel="alternate" hreflang={l} href={`${SITE_URL}/${l}/${altPath(l)}`} />)}
     <link rel="alternate" hreflang="x-default" href={xDefault} />
-    {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large" />}
+    {robotsNoindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large" />}
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={fullTitle} />

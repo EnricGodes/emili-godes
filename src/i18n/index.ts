@@ -9,6 +9,9 @@
 export const LOCALES = ['es', 'ca', 'en', 'fr', 'de', 'it'] as const;
 export type Lang = (typeof LOCALES)[number];
 export const DEFAULT_LANG: Lang = 'es';
+/** Idiomas que se ofrecen a Google (index + hreflang + sitemap). Los demás se publican con noindex:
+ *  dominio sin autoridad → concentrar la indexación en es/ca (decisión dic-2026; ampliar cuando haya enlaces externos). */
+export const INDEXED_LOCALES: readonly Lang[] = ['es', 'ca'];
 
 export const LANG_NAMES: Record<Lang, string> = {
   es: 'Castellano', ca: 'Català', en: 'English', fr: 'Français', de: 'Deutsch', it: 'Italiano',

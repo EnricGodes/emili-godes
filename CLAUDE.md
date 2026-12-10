@@ -26,7 +26,7 @@ src/
   lib/catalog.ts      tipos, rutas (ambitoPath/projectPath), tituloFrom, useCatalogText(lang)
   lib/schema.ts       JSON-LD (Person, WebSite, Article, ImageGallery, BreadcrumbList)
   lib/site.ts         SITE_URL, PAGES (registro de páginas/nav), env PUBLIC_*
-  layouts/Base.astro  <head> SEO completo (title, description, canonical, hreflang ×6 + x-default, OG, JSON-LD), GTM + Consent Mode, header/footer/cookies
+  layouts/Base.astro  <head> SEO completo (title, description, canonical, hreflang es/ca + x-default, OG, JSON-LD), GTM + Consent Mode, header/footer/cookies
   components/         Header, Footer, LangSwitch, CookieConsent, UiJson (strings para JS cliente), LegalPage
   pages/[lang]/index.astro      portada
   pages/[lang]/[slug].astro     despachador de secciones con slug traducido (ui.json slug.<id>): /es/biografia/, /en/biography/, /de/impressum/…
@@ -53,7 +53,7 @@ docs/                 DEPLOY.md (Cloudflare, DNS, variables) · ANALYTICS.md (GT
 - **Traducciones:** completas en los 6 idiomas (sep-2026). Los ficheros `src/i18n/<lang>/*.json` son la única fuente; lo que falte en un idioma cae al castellano. El pipeline de ChatGPT (`i18n_export.py`/`i18n_apply.py`, carpeta `translations/`) se eliminó una vez aplicado; está en el historial de git si hiciera falta recuperarlo.
 - **Cambiar textos:** `src/i18n/es/*.json` es la fuente; los enlaces se escriben en castellano (`{{base}}biografia/`, `{{base}}legal/privacidad/`, `{{base}}obra/#fotografia_artistica`) y `t()` los convierte a la ruta del idioma (`localizeLinks` en `src/i18n/index.ts`); los párrafos con HTML se pintan con `set:html`.
 - **URLs por idioma:** secciones (`slug.*` en ui.json), temáticas y proyectos (slugify de la etiqueta traducida, `src/lib/catalog.ts`); el hash del explorador usa esos mismos slugs (`#science-and-medicine/torre-marimon`) y acepta las claves internas antiguas. Cambiar un slug cambia la URL pública: hacerlo antes de indexar o añadir una redirección en `public/_redirects`.
-- **SEO:** títulos/descripciones en `ui.json` (`seo.*`); `Base.astro` añade « · Emili Godes» salvo que el título ya lo contenga. Páginas legales y 404: `noindex` y fuera del sitemap. Fichas de proyecto: indexables solo si suman ≥100 palabras de descripción (ES) o tienen una destacada (`isProjectIndexable()` en `src/lib/catalog.ts`); las demás son `noindex` y quedan fuera de los sitemaps. Las descripciones se muestran como texto en la ficha («Las fotografías»).
+- **SEO:** títulos/descripciones en `ui.json` (`seo.*`); `Base.astro` añade « · Emili Godes» salvo que el título ya lo contenga. **Solo es y ca se ofrecen a Google** (`INDEXED_LOCALES` en `src/i18n/index.ts`, dic-2026): en/fr/de/it se publican con `noindex`, fuera de hreflang y del sitemap (~234 URLs). Ampliar cuando el dominio tenga enlaces externos. Páginas legales y 404: `noindex` y fuera del sitemap. Fichas de proyecto: indexables solo si suman ≥100 palabras de descripción (ES) o tienen una destacada (`isProjectIndexable()` en `src/lib/catalog.ts`); las demás son `noindex` y quedan fuera de los sitemaps. Las descripciones se muestran como texto en la ficha («Las fotografías»).
 - **Desplegar:** push a `main` → Cloudflare Pages construye (`npm run build`, output `dist`). Variables de entorno en `docs/DEPLOY.md`.
 
 ## Reglas

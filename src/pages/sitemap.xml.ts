@@ -1,9 +1,9 @@
 /**
- * Sitemap propio: todas las páginas indexables en los 6 idiomas con sus alternates hreflang.
+ * Sitemap propio: todas las páginas indexables en los idiomas de INDEXED_LOCALES (es, ca) con sus alternates hreflang.
  * (Se hace a mano porque las fichas de temática y proyecto tienen slugs distintos por idioma.)
  */
 import type { APIRoute } from 'astro';
-import { LOCALES, DEFAULT_LANG, pagePath } from '../i18n';
+import { INDEXED_LOCALES as LOCALES, DEFAULT_LANG, pagePath } from '../i18n';
 import { PAGES, SITE_URL } from '../lib/site';
 import { catalog, ambitoPath, projectPath, isProjectIndexable } from '../lib/catalog';
 
