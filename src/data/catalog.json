@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09 21:38:03",
+ "generated_at": "2026-12-12 22:43:23",
  "ambito_order": [
   "foto_fija_cine",
   "fotografia_industrial",
@@ -2079,7 +2079,7 @@
    ]
   },
   "fotografia_artistica": {
-   "count": 142,
+   "count": 143,
    "decades": [
     "1920",
     "1930",
@@ -4751,6 +4751,33 @@
        "decada": "1930"
       }
      ]
+    },
+    {
+     "slug": "cristales-de-acido-hipurico",
+     "name": "project.fotografia_artistica.cristales-de-acido-hipurico",
+     "lugar": "",
+     "fecha": "1930",
+     "year": 1930,
+     "decada": "1930",
+     "count": 1,
+     "cover": "cristales-acido-hipurico.jpg",
+     "fondos": [
+      "mnac"
+     ],
+     "photos": [
+      {
+       "orig": "cristales-acido-hipurico.png",
+       "file": "cristales-acido-hipurico.jpg",
+       "w": 1000,
+       "h": 556,
+       "desc": "dae58ea75de7",
+       "fecha": "1930",
+       "lugar": "",
+       "categoria": "fotografia_artistica",
+       "fondo": "mnac",
+       "decada": "1930"
+      }
+     ]
     }
    ]
   },
@@ -5887,7 +5914,7 @@
    ]
   },
   "fotografia_industrial": {
-   "count": 372,
+   "count": 380,
    "decades": [
     "1900",
     "1910",
@@ -5900,7 +5927,8 @@
    ],
    "fondos": [
     "arxiu-fotografic-de-barcelona",
-    "iefc"
+    "iefc",
+    "mnac"
    ],
    "projects": [
     {
@@ -9528,6 +9556,154 @@
      ]
     },
     {
+     "slug": "obras-de-urbanizacion-de-la-montana-de-montjuic",
+     "name": "project.fotografia_industrial.obras-de-urbanizacion-de-la-montana-de-montjuic",
+     "lugar": "place.9bf3a19bb61e",
+     "fecha": "1920",
+     "year": 1920,
+     "decada": "1920",
+     "count": 11,
+     "cover": "bcn007919.jpg",
+     "fondos": [
+      "arxiu-fotografic-de-barcelona",
+      "mnac"
+     ],
+     "photos": [
+      {
+       "orig": "bcn007919.jpg",
+       "file": "bcn007919.jpg",
+       "w": 600,
+       "h": 434,
+       "desc": "f64efd9590b6",
+       "fecha": "1920",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_industrial",
+       "fondo": "arxiu-fotografic-de-barcelona",
+       "decada": "1920"
+      },
+      {
+       "orig": "bcn007920.jpg",
+       "file": "bcn007920.jpg",
+       "w": 600,
+       "h": 437,
+       "desc": "afffe23cea2b",
+       "fecha": "1920",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_industrial",
+       "fondo": "arxiu-fotografic-de-barcelona",
+       "decada": "1920"
+      },
+      {
+       "orig": "bcn007921.jpg",
+       "file": "bcn007921.jpg",
+       "w": 600,
+       "h": 470,
+       "desc": "8ca6137dda58",
+       "fecha": "1920",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_industrial",
+       "fondo": "arxiu-fotografic-de-barcelona",
+       "decada": "1920"
+      },
+      {
+       "orig": "montjuic01.png",
+       "file": "montjuic01.jpg",
+       "w": 1000,
+       "h": 643,
+       "desc": "c74e4d9b8ce6",
+       "fecha": "1920",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_industrial",
+       "fondo": "mnac",
+       "decada": "1920"
+      },
+      {
+       "orig": "montjuic02.png",
+       "file": "montjuic02.jpg",
+       "w": 1000,
+       "h": 643,
+       "desc": "c74e4d9b8ce6",
+       "fecha": "1920",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_industrial",
+       "fondo": "mnac",
+       "decada": "1920"
+      },
+      {
+       "orig": "montjuic03.png",
+       "file": "montjuic03.jpg",
+       "w": 1000,
+       "h": 643,
+       "desc": "afffe23cea2b",
+       "fecha": "1920",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_industrial",
+       "fondo": "mnac",
+       "decada": "1920"
+      },
+      {
+       "orig": "montjuic04.png",
+       "file": "montjuic04.jpg",
+       "w": 1000,
+       "h": 668,
+       "desc": "c74e4d9b8ce6",
+       "fecha": "1920",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_industrial",
+       "fondo": "mnac",
+       "decada": "1920"
+      },
+      {
+       "orig": "montjuic05.png",
+       "file": "montjuic05.jpg",
+       "w": 1000,
+       "h": 609,
+       "desc": "c74e4d9b8ce6",
+       "fecha": "1920",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_industrial",
+       "fondo": "mnac",
+       "decada": "1920"
+      },
+      {
+       "orig": "montjuic06.png",
+       "file": "montjuic06.jpg",
+       "w": 1000,
+       "h": 655,
+       "desc": "c74e4d9b8ce6",
+       "fecha": "1920",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_industrial",
+       "fondo": "mnac",
+       "decada": "1920"
+      },
+      {
+       "orig": "montjuic07.png",
+       "file": "montjuic07.jpg",
+       "w": 1000,
+       "h": 617,
+       "desc": "c74e4d9b8ce6",
+       "fecha": "1920",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_industrial",
+       "fondo": "mnac",
+       "decada": "1920"
+      },
+      {
+       "orig": "montjuic08.png",
+       "file": "montjuic08.jpg",
+       "w": 1000,
+       "h": 652,
+       "desc": "c74e4d9b8ce6",
+       "fecha": "1920",
+       "lugar": "place.9bf3a19bb61e",
+       "categoria": "fotografia_industrial",
+       "fondo": "mnac",
+       "decada": "1920"
+      }
+     ]
+    },
+    {
      "slug": "promocion-de-almacenes-industriales-sin-identificar",
      "name": "project.fotografia_industrial.promocion-de-almacenes-industriales-sin-identificar",
      "lugar": "place.a9e699a3cd72",
@@ -10577,57 +10753,6 @@
        "categoria": "fotografia_industrial",
        "fondo": "iefc",
        "decada": "1950"
-      }
-     ]
-    },
-    {
-     "slug": "obras-de-urbanizacion-de-la-montana-de-montjuic",
-     "name": "project.fotografia_industrial.obras-de-urbanizacion-de-la-montana-de-montjuic",
-     "lugar": "place.9bf3a19bb61e",
-     "fecha": "1920",
-     "year": 1920,
-     "decada": "1920",
-     "count": 3,
-     "cover": "bcn007919.jpg",
-     "fondos": [
-      "arxiu-fotografic-de-barcelona"
-     ],
-     "photos": [
-      {
-       "orig": "bcn007919.jpg",
-       "file": "bcn007919.jpg",
-       "w": 600,
-       "h": 434,
-       "desc": "f64efd9590b6",
-       "fecha": "1920",
-       "lugar": "place.9bf3a19bb61e",
-       "categoria": "fotografia_industrial",
-       "fondo": "arxiu-fotografic-de-barcelona",
-       "decada": "1920"
-      },
-      {
-       "orig": "bcn007920.jpg",
-       "file": "bcn007920.jpg",
-       "w": 600,
-       "h": 437,
-       "desc": "afffe23cea2b",
-       "fecha": "1920",
-       "lugar": "place.9bf3a19bb61e",
-       "categoria": "fotografia_industrial",
-       "fondo": "arxiu-fotografic-de-barcelona",
-       "decada": "1920"
-      },
-      {
-       "orig": "bcn007921.jpg",
-       "file": "bcn007921.jpg",
-       "w": 600,
-       "h": 470,
-       "desc": "8ca6137dda58",
-       "fecha": "1920",
-       "lugar": "place.9bf3a19bb61e",
-       "categoria": "fotografia_industrial",
-       "fondo": "arxiu-fotografic-de-barcelona",
-       "decada": "1920"
       }
      ]
     },
@@ -37838,12 +37963,12 @@
  "fondos": [
   "filmoteca-de-catalunya",
   "iefc",
-  "museo-universidad-de-navarra",
   "mnac",
+  "museo-universidad-de-navarra",
   "archivo-angel-arrue-astiazaran",
   "museo-reina-sofia",
   "arxiu-fotografic-de-barcelona",
   "coleccion-carles-sindreu"
  ],
- "total": 2816
+ "total": 2825
 }

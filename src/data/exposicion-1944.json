@@ -19,5 +19,5 @@
   { "n": 18, "orig": "Cactus", "ambito": "fotografia_artistica", "project": "cactus-punxos", "file": "202126-000_011014.jpg", "status": "id" },
   { "n": 19, "orig": "Flor de almendro", "ambito": "fotografia_artistica", "project": "flor-de-ametllar", "file": "26_5392_flor_de_ametllar.jpg", "status": "id" },
   { "n": 20, "orig": "Capullo de almendro, corte longitudinal", "ambito": "fotografia_artistica", "project": "poncella-d-ametller", "file": "202124-000_011012.jpg", "status": "id" },
-  { "n": 21, "orig": "Cristales de ácido hipúrico", "status": "none" }
+  { "n": 21, "orig": "Cristales de ácido hipúrico", "ambito": "fotografia_artistica", "project": "cristales-de-acido-hipurico", "file": "cristales-acido-hipurico.jpg", "status": "id" }
 ]
