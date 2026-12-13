@@ -30,7 +30,7 @@ src/
   components/         Header, Footer, LangSwitch, CookieConsent, UiJson (strings para JS cliente), LegalPage
   pages/[lang]/index.astro      portada
   pages/[lang]/[slug].astro     despachador de secciones con slug traducido (ui.json slug.<id>): /es/biografia/, /en/biography/, /de/impressum/…
-  components/pages/*.astro      contenido de cada sección (Biografia, Obra=explorador, MiradaModerna, Destacadas, Legado, Investigacion, Creditos, Contacto) + LegalPage
+  components/pages/*.astro      contenido de cada sección (Biografia, Obra=explorador, MiradaModerna, Destacadas, Legado, Prensa, Investigacion, Creditos, Contacto) + LegalPage
   pages/[lang]/[obra]/[ambito]/index · [project]   9 temáticas y 258 fichas, todo con slugs traducidos (/en/work/science-and-medicine/…)
   pages/404.astro               404 único (dist/404.html, el que usa Cloudflare Pages)
   pages/data/catalog.[lang].json.ts   JSON resuelto por idioma para el explorador
@@ -60,5 +60,6 @@ docs/                 DEPLOY.md (Cloudflare, DNS, variables) · ANALYTICS.md (GT
 
 - Sin referencias a Godesia en la web (proyecto independiente).
 - `public/photos/obra/` lo escribe solo el importador (borra huérfanas). No editar a mano.
-- Cloudflare Pages: máximo 20.000 ficheros por deploy y 25 MB por fichero. Hoy ~7.400.
+- Cloudflare Pages: máximo 20.000 ficheros por deploy y 25 MB por fichero. Hoy ~7.400. Vídeos: solo fragmentos recortados por debajo de 25 MB (`public/assets/prensa/`).
+- `/photos/` y `/assets/` se sirven con caché `immutable` de un año: para sustituir una imagen, cambiarle el nombre al fichero (si no, sigue saliendo la antigua).
 - Commit + push a GitHub (`EnricGodes/emili-godes`) al terminar cada bloque de trabajo.
