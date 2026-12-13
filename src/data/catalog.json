@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12 22:43:23",
+ "generated_at": "2026-12-13 13:28:01",
  "ambito_order": [
   "foto_fija_cine",
   "fotografia_industrial",
@@ -2079,7 +2079,7 @@
    ]
   },
   "fotografia_artistica": {
-   "count": 143,
+   "count": 146,
    "decades": [
     "1920",
     "1930",
@@ -4771,6 +4771,87 @@
        "w": 1000,
        "h": 556,
        "desc": "dae58ea75de7",
+       "fecha": "1930",
+       "lugar": "",
+       "categoria": "fotografia_artistica",
+       "fondo": "mnac",
+       "decada": "1930"
+      }
+     ]
+    },
+    {
+     "slug": "salamanquesa",
+     "name": "project.fotografia_artistica.salamanquesa",
+     "lugar": "",
+     "fecha": "1930",
+     "year": 1930,
+     "decada": "1930",
+     "count": 1,
+     "cover": "expo1944-05-salamanquesa.jpg",
+     "fondos": [
+      "mnac"
+     ],
+     "photos": [
+      {
+       "orig": "expo1944-05-salamanquesa.jpg",
+       "file": "expo1944-05-salamanquesa.jpg",
+       "w": 1000,
+       "h": 742,
+       "desc": "8429abf09749",
+       "fecha": "1930",
+       "lugar": "",
+       "categoria": "fotografia_artistica",
+       "fondo": "mnac",
+       "decada": "1930"
+      }
+     ]
+    },
+    {
+     "slug": "hormiga",
+     "name": "project.fotografia_artistica.hormiga",
+     "lugar": "",
+     "fecha": "1930",
+     "year": 1930,
+     "decada": "1930",
+     "count": 1,
+     "cover": "expo1944-07-hormiga.jpg",
+     "fondos": [
+      "mnac"
+     ],
+     "photos": [
+      {
+       "orig": "expo1944-07-hormiga.jpg",
+       "file": "expo1944-07-hormiga.jpg",
+       "w": 1000,
+       "h": 782,
+       "desc": "af4b6cf1035a",
+       "fecha": "1930",
+       "lugar": "",
+       "categoria": "fotografia_artistica",
+       "fondo": "mnac",
+       "decada": "1930"
+      }
+     ]
+    },
+    {
+     "slug": "hormiga-leon",
+     "name": "project.fotografia_artistica.hormiga-leon",
+     "lugar": "",
+     "fecha": "1930",
+     "year": 1930,
+     "decada": "1930",
+     "count": 1,
+     "cover": "expo1944-08-hormiga-leon.jpg",
+     "fondos": [
+      "mnac"
+     ],
+     "photos": [
+      {
+       "orig": "expo1944-08-hormiga-leon.jpg",
+       "file": "expo1944-08-hormiga-leon.jpg",
+       "w": 721,
+       "h": 1000,
+       "desc": "b29f99224f6b",
        "fecha": "1930",
        "lugar": "",
        "categoria": "fotografia_artistica",
@@ -37970,5 +38051,5 @@
   "arxiu-fotografic-de-barcelona",
   "coleccion-carles-sindreu"
  ],
- "total": 2825
+ "total": 2828
 }

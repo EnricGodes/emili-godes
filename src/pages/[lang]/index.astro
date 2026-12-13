@@ -40,7 +40,10 @@ const description = t('seo.home.description');
           <h2>{t('index.008')}</h2>
           <Fragment set:html={t('index.009')} />
         </div>
-        <img class="eg-about__seal" src="/assets/godes-sello.svg" width="498" height="558" alt="Godes Fotograf · Bertran 39" loading="lazy" decoding="async" />
+        <div class="eg-about__marks">
+          <img class="eg-about__seal" src="/assets/godes-sello.svg" width="498" height="558" alt="Godes Fotograf · Bertran 39" loading="lazy" decoding="async" />
+          <img class="eg-about__sign" src="/assets/godes-rotulo.jpg" width="958" height="513" alt="Fotografías de Emilio Godes Hurtado" loading="lazy" decoding="async" />
+        </div>
       </div>
       <h3>{t('index.010')}</h3>
       <nav class="eg-anchor-nav" aria-label={t('obra.themes')}>
