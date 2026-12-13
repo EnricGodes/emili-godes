@@ -1,0 +1,86 @@
+---
+/**
+ * Prensa: artículos y programas que han tratado la obra de Emili Godes (más reciente primero).
+ * Textos en pages.json (prensa.*); imágenes y vídeo en public/assets/prensa/.
+ * El fragmento de 3Cat (programa «Fotografies», 2012) se reproduce con permiso de 3Cat.
+ * Al sustituir un fichero de assets, cambiarle el nombre: se sirven con caché immutable.
+ */
+import Base from '../../layouts/Base.astro';
+import { pagePath, pageAlternates, SITE_URL } from '../../lib/site';
+import { useT, type Lang } from '../../i18n';
+import { article, breadcrumb } from '../../lib/schema';
+import { projectPath } from '../../lib/catalog';
+interface Props { lang: Lang }
+const { lang } = Astro.props as Props;
+const t = useT(lang);
+const base = `/${lang}/`;
+const url = pagePath(lang, 'prensa');
+const title = t('seo.prensa.title');
+const description = t('seo.prensa.description');
+const A = '/assets/prensa/';
+const cordobaHref = projectPath(lang, 'fotografia_artistica', 'sin-titulo-cordoba');
+
+const videoLd = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: t('prensa.3cat.title'),
+  description: t('prensa.3cat.alt'),
+  thumbnailUrl: SITE_URL + A + '3cat-fotografies-2012-retrat.jpg',
+  contentUrl: SITE_URL + A + '3cat-fotografies-2012-emili-godes.mp4',
+  uploadDate: '2012-01-20',
+  duration: 'PT3M4S',
+  inLanguage: 'ca',
+  publisher: { '@type': 'Organization', name: '3Cat' },
+};
+const jsonLd = [
+  article(lang, { url, headline: title, description, image: A + 'cordopolis-2026-cordoba-1927.jpg' }),
+  breadcrumb([{ name: t('breadcrumb.home'), url: base }, { name: t('nav.prensa'), url }]),
+  videoLd,
+];
+---
+<Base lang={lang} title={title} description={description} path={url.slice(4)} alternates={pageAlternates('prensa')} activeNav="legado" ogType="article" ogImage={A + 'cordopolis-2026-cordoba-1927.jpg'} jsonLd={jsonLd}>
+  <section class="eg-section">
+    <div class="eg-container eg-container--narrow">
+      <p class="eg-kicker">{t('prensa.kicker')}</p>
+      <h1 class="eg-page-title">{t('prensa.h1')}</h1>
+      <div class="eg-lead" set:html={t('prensa.lead')}></div>
+    </div>
+  </section>
+
+  <section class="eg-section eg-section--tint">
+    <div class="eg-container eg-container--narrow">
+      <article class="eg-press">
+        <a class="eg-press__media" href="https://cordopolis.eldiario.es/cordoba-hoy/sociedad/imagenes-cordoba-fotografo-tomo-siglo-ahora-muestran-golpe-clic_3_13726677.html" rel="noopener" target="_blank">
+          <img src={A + 'cordopolis-2026-cordoba-1927.jpg'} width="1200" height="675" alt={t('prensa.cordopolis.alt')} loading="eager" />
+        </a>
+        <p class="eg-press__meta">{t('prensa.cordopolis.meta')}</p>
+        <h2 class="eg-press__title">{t('prensa.cordopolis.title')}</h2>
+        <div class="eg-press__text" set:html={t('prensa.cordopolis.text')}></div>
+        <p class="eg-press__links">
+          <a href="https://cordopolis.eldiario.es/cordoba-hoy/sociedad/imagenes-cordoba-fotografo-tomo-siglo-ahora-muestran-golpe-clic_3_13726677.html" rel="noopener" target="_blank">{t('prensa.cordopolis.link')} ↗</a>
+          <a href={cordobaHref}>{t('prensa.cordopolis.serie')} →</a>
+        </p>
+      </article>
+
+      <article class="eg-press">
+        <div class="eg-press__media">
+          <video controls preload="none" playsinline width="1280" height="720" poster={A + '3cat-fotografies-2012-retrat.jpg'} aria-label={t('prensa.3cat.alt')}>
+            <source src={A + '3cat-fotografies-2012-emili-godes.mp4'} type="video/mp4" />
+          </video>
+        </div>
+        <p class="eg-press__meta">{t('prensa.3cat.meta')}</p>
+        <h2 class="eg-press__title">{t('prensa.3cat.title')}</h2>
+        <div class="eg-press__text" set:html={t('prensa.3cat.text')}></div>
+        <p class="eg-press__links">
+          <a href="https://www.3cat.cat/3cat/fotografia-gastronomica/video/3911950/" rel="noopener" target="_blank">{t('prensa.3cat.link')} ↗</a>
+        </p>
+        <p class="eg-note">{t('prensa.3cat.credit')}</p>
+      </article>
+
+      <div class="eg-related">
+        <a href={pagePath(lang, 'legado')}>{t('nav.legado')} →</a>
+        <a href={pagePath(lang, 'contacto')}>{t('prensa.contacto')} →</a>
+      </div>
+    </div>
+  </section>
+</Base>

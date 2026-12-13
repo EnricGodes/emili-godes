@@ -625,5 +625,21 @@
  "exposicion_luz.021": "Ver la serie en el catálogo →",
  "exposicion_luz.022": "El álbum de la Exposición de la Luz →",
  "biografia.100": "Emili Godes Hurtado con pipa, 1920.",
- "biografia.101": "Retrato de Emili Godes con pipa, 1920"
+ "biografia.101": "Retrato de Emili Godes con pipa, 1920",
+ "prensa.kicker": "Prensa",
+ "prensa.h1": "Emili Godes en los medios",
+ "prensa.lead": "<p>Artículos y programas que han tratado la vida y la obra de Emili Godes, del más reciente al más antiguo. Si has publicado algo sobre él o conoces alguna referencia que falte, <a href=\"{{base}}contacto/\">escríbenos</a>.</p>",
+ "prensa.cordopolis.meta": "Cordópolis · 12 de diciembre de 2026 · Carmen Reina",
+ "prensa.cordopolis.text": "<p>El diario cordobés recupera el reportaje que Emili Godes hizo en Córdoba en 1927: la Mezquita, el Puente Romano, la Torre de la Malmuerta, el Palacio de Viana, las Ermitas y escenas de calle. Ese mismo año la serie obtuvo el premio de honor del Concurso de Arte de la Sociedad Cordobesa de Arqueología y Excursionismo. El artículo cuenta cómo la familia ha reunido en esta web la obra dispersa del fotógrafo.</p>",
+ "prensa.cordopolis.alt": "Tres fotografías de Córdoba de Emili Godes, 1927: niños bajo un arco, las naves de la Mezquita y un burro con alforjas",
+ "prensa.cordopolis.link": "Leer el artículo en Cordópolis",
+ "prensa.cordopolis.serie": "Ver la serie de Córdoba (1927)",
+ "prensa.3cat.meta": "3Cat (TV3) · Fotografies · 20 de enero de 2012",
+ "prensa.3cat.text": "<p>El programa <em>Fotografies</em>, de TV3, dedicó parte de este capítulo a Emili Godes. El recorrido empieza en Montjuïc, con sus fotografías de las obras de urbanización de la montaña, sigue en el archivo, ante sus copias originales y su retrato con pipa, y continúa en Arenys de Mar con sus fotomacrografías de insectos. Aquí puede verse el fragmento dedicado a Godes (3 minutos); el capítulo completo, de 25 minutos, está en 3Cat.</p>",
+ "prensa.3cat.alt": "Fragmento del programa Fotografies (TV3, 2012) dedicado al fotógrafo Emili Godes",
+ "prensa.3cat.link": "Ver el capítulo completo en 3Cat",
+ "prensa.3cat.credit": "Fragmento reproducido con permiso de 3Cat.",
+ "prensa.contacto": "¿Falta algún artículo? Escríbenos",
+ "prensa.cordopolis.title": "Las imágenes de Córdoba que un fotógrafo tomó hace un siglo y ahora se muestran a golpe de clic",
+ "prensa.3cat.title": "Fotografies · Fotografia gastronòmica"
 }

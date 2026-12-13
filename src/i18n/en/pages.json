@@ -625,5 +625,21 @@
  "exposicion_luz.021": "See the series in the catalogue →",
  "exposicion_luz.022": "The Light Exhibition album →",
  "biografia.100": "Emili Godes Hurtado with a pipe, 1920.",
- "biografia.101": "Portrait of Emili Godes with a pipe, 1920"
+ "biografia.101": "Portrait of Emili Godes with a pipe, 1920",
+ "prensa.kicker": "Press",
+ "prensa.h1": "Emili Godes in the media",
+ "prensa.lead": "<p>Articles and programmes about the life and work of Emili Godes, most recent first. If you have published something about him or know of a reference that is missing, <a href=\"{{base}}contacto/\">write to us</a>.</p>",
+ "prensa.cordopolis.meta": "Cordópolis · 12 December 2026 · Carmen Reina",
+ "prensa.cordopolis.text": "<p>The Córdoba daily revisits the photo report Emili Godes made in Córdoba in 1927: the Mosque, the Roman Bridge, the Malmuerta Tower, the Palacio de Viana, the Hermitages and street scenes. That same year the series won the honorary prize at the Art Competition of the Sociedad Cordobesa de Arqueología y Excursionismo. The article explains how the family has brought the photographer’s scattered work together on this website.</p>",
+ "prensa.cordopolis.alt": "Three photographs of Córdoba by Emili Godes, 1927: children under an arch, the aisles of the Mosque and a donkey with saddlebags",
+ "prensa.cordopolis.link": "Read the article in Cordópolis",
+ "prensa.cordopolis.serie": "See the Córdoba series (1927)",
+ "prensa.3cat.meta": "3Cat (TV3) · Fotografies · 20 January 2012",
+ "prensa.3cat.text": "<p>TV3’s programme <em>Fotografies</em> devoted part of this episode to Emili Godes. It begins on Montjuïc, with his photographs of the works to develop the hill, moves to the archive, with his original prints and his portrait with a pipe, and continues in Arenys de Mar with his photomacrographs of insects. The excerpt about Godes (3 minutes) can be watched here; the full 25-minute episode is on 3Cat.</p>",
+ "prensa.3cat.alt": "Excerpt from the programme Fotografies (TV3, 2012) about the photographer Emili Godes",
+ "prensa.3cat.link": "Watch the full episode on 3Cat",
+ "prensa.3cat.credit": "Excerpt reproduced with permission from 3Cat.",
+ "prensa.contacto": "Missing an article? Write to us",
+ "prensa.cordopolis.title": "Las imágenes de Córdoba que un fotógrafo tomó hace un siglo y ahora se muestran a golpe de clic",
+ "prensa.3cat.title": "Fotografies · Fotografia gastronòmica"
 }

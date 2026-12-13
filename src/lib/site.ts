@@ -24,6 +24,7 @@ export const PAGES: PageDef[] = [
   { id: 'legado', nav: true, footer: true },
   { id: 'exposicion', nav: false, footer: true },
   { id: 'exposicion_luz', nav: false, footer: true },
+  { id: 'prensa', nav: false, footer: true },
   { id: 'investigacion', nav: true, footer: true },
   { id: 'creditos', nav: false, footer: true },
   { id: 'contacto', nav: false, footer: true },

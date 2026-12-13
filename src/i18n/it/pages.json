@@ -625,5 +625,21 @@
  "exposicion_luz.021": "Vedi la serie nel catalogo →",
  "exposicion_luz.022": "L’album della Mostra della Luce →",
  "biografia.100": "Emili Godes Hurtado con la pipa, 1920.",
- "biografia.101": "Ritratto di Emili Godes con la pipa, 1920"
+ "biografia.101": "Ritratto di Emili Godes con la pipa, 1920",
+ "prensa.kicker": "Stampa",
+ "prensa.h1": "Emili Godes sui media",
+ "prensa.lead": "<p>Articoli e programmi dedicati alla vita e all’opera di Emili Godes, dal più recente al più antico. Se hai pubblicato qualcosa su di lui o conosci un riferimento che manca, <a href=\"{{base}}contacto/\">scrivici</a>.</p>",
+ "prensa.cordopolis.meta": "Cordópolis · 12 dicembre 2026 · Carmen Reina",
+ "prensa.cordopolis.text": "<p>Il quotidiano di Cordova riscopre il reportage che Emili Godes realizzò a Cordova nel 1927: la Moschea, il Ponte romano, la Torre della Malmuerta, il Palazzo di Viana, gli Eremi e scene di strada. Quello stesso anno la serie ottenne il premio d’onore del Concorso d’arte della Sociedad Cordobesa de Arqueología y Excursionismo. L’articolo racconta come la famiglia abbia riunito su questo sito l’opera dispersa del fotografo.</p>",
+ "prensa.cordopolis.alt": "Tre fotografie di Cordova di Emili Godes, 1927: bambini sotto un arco, le navate della Moschea e un asino con le bisacce",
+ "prensa.cordopolis.link": "Leggi l’articolo su Cordópolis",
+ "prensa.cordopolis.serie": "Vedi la serie di Cordova (1927)",
+ "prensa.3cat.meta": "3Cat (TV3) · Fotografies · 20 gennaio 2012",
+ "prensa.3cat.text": "<p>Il programma <em>Fotografies</em> di TV3 ha dedicato parte di questa puntata a Emili Godes. Il percorso parte da Montjuïc, con le sue fotografie dei lavori di urbanizzazione della collina, prosegue in archivio, davanti alle sue stampe originali e al suo ritratto con la pipa, e continua ad Arenys de Mar con le sue fotomacrografie di insetti. Qui si può vedere l’estratto dedicato a Godes (3 minuti); la puntata completa, di 25 minuti, è su 3Cat.</p>",
+ "prensa.3cat.alt": "Estratto del programma Fotografies (TV3, 2012) dedicato al fotografo Emili Godes",
+ "prensa.3cat.link": "Guarda la puntata completa su 3Cat",
+ "prensa.3cat.credit": "Estratto riprodotto con il permesso di 3Cat.",
+ "prensa.contacto": "Manca un articolo? Scrivici",
+ "prensa.cordopolis.title": "Las imágenes de Córdoba que un fotógrafo tomó hace un siglo y ahora se muestran a golpe de clic",
+ "prensa.3cat.title": "Fotografies · Fotografia gastronòmica"
 }

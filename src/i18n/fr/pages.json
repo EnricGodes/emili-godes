@@ -625,5 +625,21 @@
  "exposicion_luz.021": "Voir la série dans le catalogue →",
  "exposicion_luz.022": "L’album de l’Exposition de la Lumière →",
  "biografia.100": "Emili Godes Hurtado à la pipe, 1920.",
- "biografia.101": "Portrait d’Emili Godes à la pipe, 1920"
+ "biografia.101": "Portrait d’Emili Godes à la pipe, 1920",
+ "prensa.kicker": "Presse",
+ "prensa.h1": "Emili Godes dans les médias",
+ "prensa.lead": "<p>Articles et émissions consacrés à la vie et à l’œuvre d’Emili Godes, du plus récent au plus ancien. Si vous avez publié quelque chose sur lui ou connaissez une référence qui manque, <a href=\"{{base}}contacto/\">écrivez-nous</a>.</p>",
+ "prensa.cordopolis.meta": "Cordópolis · 12 décembre 2026 · Carmen Reina",
+ "prensa.cordopolis.text": "<p>Le quotidien de Cordoue revient sur le reportage qu’Emili Godes réalisa à Cordoue en 1927 : la Mosquée, le Pont romain, la tour de la Malmuerta, le palais de Viana, les Ermitages et des scènes de rue. La même année, la série obtint le prix d’honneur du Concours d’art de la Sociedad Cordobesa de Arqueología y Excursionismo. L’article raconte comment la famille a réuni sur ce site l’œuvre dispersée du photographe.</p>",
+ "prensa.cordopolis.alt": "Trois photographies de Cordoue par Emili Godes, 1927 : des enfants sous une arcade, les nefs de la Mosquée et un âne avec ses sacoches",
+ "prensa.cordopolis.link": "Lire l’article sur Cordópolis",
+ "prensa.cordopolis.serie": "Voir la série de Cordoue (1927)",
+ "prensa.3cat.meta": "3Cat (TV3) · Fotografies · 20 janvier 2012",
+ "prensa.3cat.text": "<p>L’émission <em>Fotografies</em> de TV3 a consacré une partie de cet épisode à Emili Godes. Le parcours commence à Montjuïc, avec ses photographies des travaux d’aménagement de la colline, se poursuit aux archives, devant ses tirages originaux et son portrait à la pipe, puis à Arenys de Mar avec ses photomacrographies d’insectes. L’extrait consacré à Godes (3 minutes) est visible ici ; l’épisode complet, de 25 minutes, est sur 3Cat.</p>",
+ "prensa.3cat.alt": "Extrait de l’émission Fotografies (TV3, 2012) consacré au photographe Emili Godes",
+ "prensa.3cat.link": "Voir l’épisode complet sur 3Cat",
+ "prensa.3cat.credit": "Extrait reproduit avec l’autorisation de 3Cat.",
+ "prensa.contacto": "Un article manque ? Écrivez-nous",
+ "prensa.cordopolis.title": "Las imágenes de Córdoba que un fotógrafo tomó hace un siglo y ahora se muestran a golpe de clic",
+ "prensa.3cat.title": "Fotografies · Fotografia gastronòmica"
 }
