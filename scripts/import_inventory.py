@@ -70,6 +70,7 @@ FOLDER = {
     "Arxiu Fotogràfic de Barcelona": ["Arxiu Fotogràfic de Barcelona"],
     "Colección Carles Sindreu": ["Coleccion Carles Sindreu"],
     "Archivo Ángel Arrúe Astiazarán": ["Archivo Angel Arrue"],
+    "Legado Max Aub - Filmoteca de Valencia": ["Legado Max Aub"],
 }
 
 # categoría (ES, tal cual en el Excel) → (slug de ámbito, ES, CA)

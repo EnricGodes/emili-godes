@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13 13:28:01",
+ "generated_at": "2026-12-13 15:49:23",
  "ambito_order": [
   "foto_fija_cine",
   "fotografia_industrial",
@@ -12581,7 +12581,7 @@
    ]
   },
   "foto_fija_cine": {
-   "count": 1684,
+   "count": 1706,
    "decades": [
     "1930",
     "1940",
@@ -12591,6 +12591,7 @@
    "fondos": [
     "filmoteca-de-catalunya",
     "iefc",
+    "legado-max-aub-filmoteca-de-valencia",
     "museo-universidad-de-navarra"
    ],
    "projects": [
@@ -32677,6 +32678,285 @@
      ]
     },
     {
+     "slug": "espoir-sierra-de-teruel",
+     "name": "project.foto_fija_cine.espoir-sierra-de-teruel",
+     "lugar": "place.2607113d1542",
+     "fecha": "1938",
+     "year": 1938,
+     "decada": "1930",
+     "count": 22,
+     "cover": "sierra-de-teruel-01-santa-ana-ivc-1126-17.jpg",
+     "fondos": [
+      "legado-max-aub-filmoteca-de-valencia"
+     ],
+     "photos": [
+      {
+       "orig": "sierra-de-teruel-01-santa-ana-ivc-1126-17.jpg",
+       "file": "sierra-de-teruel-01-santa-ana-ivc-1126-17.jpg",
+       "w": 1000,
+       "h": 643,
+       "desc": "19fb41e56fea",
+       "fecha": "1938",
+       "lugar": "place.5a8c4e429775",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-02-santa-ana-ivc-1126-21.jpg",
+       "file": "sierra-de-teruel-02-santa-ana-ivc-1126-21.jpg",
+       "w": 1000,
+       "h": 640,
+       "desc": "2a415da5e1b3",
+       "fecha": "1938",
+       "lugar": "place.5a8c4e429775",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-03-santa-ana-marion.jpg",
+       "file": "sierra-de-teruel-03-santa-ana-marion.jpg",
+       "w": 1000,
+       "h": 711,
+       "desc": "0da83f79e5bc",
+       "fecha": "1938",
+       "lugar": "place.5a8c4e429775",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-04-santa-ana-universo-374.jpg",
+       "file": "sierra-de-teruel-04-santa-ana-universo-374.jpg",
+       "w": 1000,
+       "h": 714,
+       "desc": "e549a42d6fde",
+       "fecha": "1938",
+       "lugar": "place.5a8c4e429775",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-05-santa-ana-universo-375.jpg",
+       "file": "sierra-de-teruel-05-santa-ana-universo-375.jpg",
+       "w": 1000,
+       "h": 623,
+       "desc": "7cc76d9d9920",
+       "fecha": "1938",
+       "lugar": "place.5a8c4e429775",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-06-santa-ana-universo-374.png",
+       "file": "sierra-de-teruel-06-santa-ana-universo-374.jpg",
+       "w": 1000,
+       "h": 677,
+       "desc": "e549a42d6fde",
+       "fecha": "1938",
+       "lugar": "place.5a8c4e429775",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-07-tarragona-page-berenguer-aub.jpg",
+       "file": "sierra-de-teruel-07-tarragona-page-berenguer-aub.jpg",
+       "w": 1000,
+       "h": 642,
+       "desc": "eb12392f3805",
+       "fecha": "1938",
+       "lugar": "place.3ac1421360d2",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-08-tarragona-canon.png",
+       "file": "sierra-de-teruel-08-tarragona-canon.jpg",
+       "w": 1000,
+       "h": 696,
+       "desc": "22872fe1189d",
+       "fecha": "1938",
+       "lugar": "place.3ac1421360d2",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-09-tarragona-perro.jpg",
+       "file": "sierra-de-teruel-09-tarragona-perro.jpg",
+       "w": 1000,
+       "h": 558,
+       "desc": "2134a87d2a6e",
+       "fecha": "1938",
+       "lugar": "place.3ac1421360d2",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-10-malraux-collbato.jpg",
+       "file": "sierra-de-teruel-10-malraux-collbato.jpg",
+       "w": 281,
+       "h": 179,
+       "desc": "607eb95be3f0",
+       "fecha": "1938",
+       "lugar": "place.2607113d1542",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-11-collbato-filmoteca.jpg",
+       "file": "sierra-de-teruel-11-collbato-filmoteca.jpg",
+       "w": 1000,
+       "h": 692,
+       "desc": "6f663a4ea7f0",
+       "fecha": "1938",
+       "lugar": "place.2607113d1542",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-12-collbato-ivc.jpg",
+       "file": "sierra-de-teruel-12-collbato-ivc.jpg",
+       "w": 1000,
+       "h": 738,
+       "desc": "1ceb305fb09a",
+       "fecha": "1938",
+       "lugar": "place.2607113d1542",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-13-collbato-aub-malraux.jpg",
+       "file": "sierra-de-teruel-13-collbato-aub-malraux.jpg",
+       "w": 245,
+       "h": 206,
+       "desc": "11b13d5fdd87",
+       "fecha": "1938",
+       "lugar": "place.2607113d1542",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-14-collbato-camara.jpg",
+       "file": "sierra-de-teruel-14-collbato-camara.jpg",
+       "w": 724,
+       "h": 1000,
+       "desc": "1ceb305fb09a",
+       "fecha": "1938",
+       "lugar": "place.2607113d1542",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-15-collbato-universo-374.png",
+       "file": "sierra-de-teruel-15-collbato-universo-374.jpg",
+       "w": 1000,
+       "h": 714,
+       "desc": "3665161ee57e",
+       "fecha": "1938",
+       "lugar": "place.2607113d1542",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-16-el-prat-reflectores.jpg",
+       "file": "sierra-de-teruel-16-el-prat-reflectores.jpg",
+       "w": 1000,
+       "h": 631,
+       "desc": "1a0fb96a6f04",
+       "fecha": "1938",
+       "lugar": "place.4df514188ba0",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-17-el-prat-camara.jpg",
+       "file": "sierra-de-teruel-17-el-prat-camara.jpg",
+       "w": 1000,
+       "h": 788,
+       "desc": "1a0fb96a6f04",
+       "fecha": "1938",
+       "lugar": "place.4df514188ba0",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-18-el-prat-el-rancho.jpg",
+       "file": "sierra-de-teruel-18-el-prat-el-rancho.jpg",
+       "w": 1000,
+       "h": 662,
+       "desc": "2d6f6391c384",
+       "fecha": "1938",
+       "lugar": "place.4df514188ba0",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-19-el-prat-universo-372.jpg",
+       "file": "sierra-de-teruel-19-el-prat-universo-372.jpg",
+       "w": 1000,
+       "h": 659,
+       "desc": "111a1001d63b",
+       "fecha": "1938",
+       "lugar": "place.4df514188ba0",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-20-orphea-regards-1938.jpg",
+       "file": "sierra-de-teruel-20-orphea-regards-1938.jpg",
+       "w": 536,
+       "h": 419,
+       "desc": "136dfd29673a",
+       "fecha": "1938",
+       "lugar": "place.fd72f4962dee",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-21-orphea-max-aub.jpg",
+       "file": "sierra-de-teruel-21-orphea-max-aub.jpg",
+       "w": 258,
+       "h": 195,
+       "desc": "bd1605b429a1",
+       "fecha": "1938",
+       "lugar": "place.fd72f4962dee",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-22-orphea-universo-372.jpg",
+       "file": "sierra-de-teruel-22-orphea-universo-372.jpg",
+       "w": 1000,
+       "h": 721,
+       "desc": "42edcac40c1e",
+       "fecha": "1938",
+       "lugar": "place.fd72f4962dee",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      }
+     ]
+    },
+    {
      "slug": "ya-tenemos-coche",
      "name": "project.foto_fija_cine.ya-tenemos-coche",
      "lugar": "",
@@ -38046,10 +38326,11 @@
   "iefc",
   "mnac",
   "museo-universidad-de-navarra",
+  "legado-max-aub-filmoteca-de-valencia",
   "archivo-angel-arrue-astiazaran",
   "museo-reina-sofia",
   "arxiu-fotografic-de-barcelona",
   "coleccion-carles-sindreu"
  ],
- "total": 2828
+ "total": 2850
 }
