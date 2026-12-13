@@ -151,11 +151,13 @@ a { color: inherit; }
 .eg-about__marks { justify-self: center; display: flex; flex-direction: column; align-items: center; gap: 28px; margin-top: 34px; }
 .eg-about__seal { width: 190px; height: auto; opacity: .9; }
 .eg-about__sign { width: 230px; height: auto; border-radius: 4px; box-shadow: 0 6px 18px rgba(28,28,23,.12); }
+.eg-about__sign--ad { width: 250px; background: #fff; }
 @media (max-width: 860px) {
   .eg-about { grid-template-columns: 1fr; gap: 8px; }
-  .eg-about__marks { flex-direction: row; justify-content: center; margin: 0 0 8px; grid-row: 1; gap: 20px; }
+  .eg-about__marks { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; margin: 0 0 8px; grid-row: 1; gap: 16px 20px; }
   .eg-about__seal { width: 110px; }
   .eg-about__sign { width: 170px; }
+  .eg-about__sign--ad { width: 240px; }
 }
 .eg-prose p { margin: 0 0 1.1em; }
 .eg-prose h3 { margin: 1.6em 0 .4em; font-size: 1.4rem; }
