@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13 15:49:23",
+ "generated_at": "2026-12-13 15:56:49",
  "ambito_order": [
   "foto_fija_cine",
   "fotografia_industrial",
@@ -12581,7 +12581,7 @@
    ]
   },
   "foto_fija_cine": {
-   "count": 1706,
+   "count": 1705,
    "decades": [
     "1930",
     "1940",
@@ -32684,7 +32684,7 @@
      "fecha": "1938",
      "year": 1938,
      "decada": "1930",
-     "count": 22,
+     "count": 21,
      "cover": "sierra-de-teruel-01-santa-ana-ivc-1126-17.jpg",
      "fondos": [
       "legado-max-aub-filmoteca-de-valencia"
@@ -32883,18 +32883,6 @@
        "decada": "1930"
       },
       {
-       "orig": "sierra-de-teruel-17-el-prat-camara.jpg",
-       "file": "sierra-de-teruel-17-el-prat-camara.jpg",
-       "w": 1000,
-       "h": 788,
-       "desc": "1a0fb96a6f04",
-       "fecha": "1938",
-       "lugar": "place.4df514188ba0",
-       "categoria": "foto_fija_cine",
-       "fondo": "legado-max-aub-filmoteca-de-valencia",
-       "decada": "1930"
-      },
-      {
        "orig": "sierra-de-teruel-18-el-prat-el-rancho.jpg",
        "file": "sierra-de-teruel-18-el-prat-el-rancho.jpg",
        "w": 1000,
@@ -32911,7 +32899,7 @@
        "file": "sierra-de-teruel-19-el-prat-universo-372.jpg",
        "w": 1000,
        "h": 659,
-       "desc": "111a1001d63b",
+       "desc": "78a6fcfdd968",
        "fecha": "1938",
        "lugar": "place.4df514188ba0",
        "categoria": "foto_fija_cine",
@@ -38332,5 +38320,5 @@
   "arxiu-fotografic-de-barcelona",
   "coleccion-carles-sindreu"
  ],
- "total": 2850
+ "total": 2849
 }
