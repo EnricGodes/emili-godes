@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13 15:56:49",
+ "generated_at": "2026-12-13 16:24:55",
  "ambito_order": [
   "foto_fija_cine",
   "fotografia_industrial",
@@ -12581,7 +12581,7 @@
    ]
   },
   "foto_fija_cine": {
-   "count": 1705,
+   "count": 1706,
    "decades": [
     "1930",
     "1940",
@@ -32680,11 +32680,11 @@
     {
      "slug": "espoir-sierra-de-teruel",
      "name": "project.foto_fija_cine.espoir-sierra-de-teruel",
-     "lugar": "place.2607113d1542",
+     "lugar": "place.5a8c4e429775",
      "fecha": "1938",
      "year": 1938,
      "decada": "1930",
-     "count": 21,
+     "count": 22,
      "cover": "sierra-de-teruel-01-santa-ana-ivc-1126-17.jpg",
      "fondos": [
       "legado-max-aub-filmoteca-de-valencia"
@@ -32696,6 +32696,18 @@
        "w": 1000,
        "h": 643,
        "desc": "19fb41e56fea",
+       "fecha": "1938",
+       "lugar": "place.5a8c4e429775",
+       "categoria": "foto_fija_cine",
+       "fondo": "legado-max-aub-filmoteca-de-valencia",
+       "decada": "1930"
+      },
+      {
+       "orig": "sierra-de-teruel-01b-santa-ana-malraux-visor.jpg",
+       "file": "sierra-de-teruel-01b-santa-ana-malraux-visor.jpg",
+       "w": 1000,
+       "h": 729,
+       "desc": "054c019b2626",
        "fecha": "1938",
        "lugar": "place.5a8c4e429775",
        "categoria": "foto_fija_cine",
@@ -38320,5 +38332,5 @@
   "arxiu-fotografic-de-barcelona",
   "coleccion-carles-sindreu"
  ],
- "total": 2849
+ "total": 2850
 }
