@@ -154,5 +154,6 @@
  "nav.prensa": "Presse",
  "slug.prensa": "presse",
  "seo.prensa.title": "Emili Godes dans la presse : articles et émissions sur le photographe",
- "seo.prensa.description": "Articles et émissions de télévision sur Emili Godes : le reportage de Cordópolis sur sa série de Cordoue (1927) et l’épisode de l’émission Fotografies de TV3 (2012), avec l’extrait vidéo."
+ "seo.prensa.description": "Articles et émissions de télévision sur Emili Godes : le reportage de Cordópolis sur sa série de Cordoue (1927) et l’épisode de l’émission Fotografies de TV3 (2012), avec l’extrait vidéo.",
+ "project.source": "Source : {name}"
 }

@@ -154,5 +154,6 @@
  "nav.prensa": "Premsa",
  "slug.prensa": "premsa",
  "seo.prensa.title": "Emili Godes a la premsa: articles i programes sobre el fotògraf",
- "seo.prensa.description": "Articles i programes de televisió sobre Emili Godes: el reportatge de Cordópolis sobre la seva sèrie de Còrdova (1927) i el capítol del programa Fotografies de TV3 (2012), amb el fragment en vídeo."
+ "seo.prensa.description": "Articles i programes de televisió sobre Emili Godes: el reportatge de Cordópolis sobre la seva sèrie de Còrdova (1927) i el capítol del programa Fotografies de TV3 (2012), amb el fragment en vídeo.",
+ "project.source": "Font: {name}"
 }

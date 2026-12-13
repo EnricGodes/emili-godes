@@ -34,6 +34,11 @@ const indexable = isProjectIndexable(p, ambitoKey);
 /** Series con una página editorial propia (reconstrucción de álbum, exposición…). */
 const EDITORIAL: Record<string, PageId> = { 'fotografia_artistica/exposicion-de-la-luz': 'exposicion_luz' };
 const editorial = EDITORIAL[`${ambitoKey}/${p.slug}`];
+/** Series cuya fuente externa se enlaza en la cabecera (p. ej. fotos publicadas sin crédito en un blog). */
+const SOURCES: Record<string, { name: string; url: string }> = {
+  'foto_fija_cine/espoir-sierra-de-teruel': { name: 'Visorhistoria', url: 'https://www.visorhistoria.com/max-aub-y-sierra-de-teruel-imagenes/' },
+};
+const source = SOURCES[`${ambitoKey}/${p.slug}`];
 const metaBits = [place, p.fecha].filter(Boolean).join(', ');
 const title = t('seo.project.title', { name });
 const description = p.count === 1
@@ -106,6 +111,7 @@ const crumbs = breadcrumb([
           <div class="eg-projactions">
             <a class="eg-btn eg-btn--outline eg-btn--sm" href={explorerUrl(lang, ambitoKey, p.slug)}>{t('obra.openExplorer')}</a>
             {editorial && <a class="eg-btn eg-btn--sm" href={pagePath(lang, editorial)}>{t('exposicion_luz.022')}</a>}
+            {source && <a class="eg-btn eg-btn--outline eg-btn--sm" href={source.url} rel="noopener" target="_blank">{t('project.source', { name: source.name })} ↗</a>}
           </div>
       </div>
     </div>

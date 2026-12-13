@@ -154,5 +154,6 @@
  "nav.prensa": "Presse",
  "slug.prensa": "presse",
  "seo.prensa.title": "Emili Godes in der Presse: Artikel und Sendungen über den Fotografen",
- "seo.prensa.description": "Artikel und Fernsehsendungen über Emili Godes: der Beitrag von Cordópolis über seine Córdoba-Serie (1927) und die Folge der TV3-Sendung Fotografies (2012) mit dem Videoausschnitt."
+ "seo.prensa.description": "Artikel und Fernsehsendungen über Emili Godes: der Beitrag von Cordópolis über seine Córdoba-Serie (1927) und die Folge der TV3-Sendung Fotografies (2012) mit dem Videoausschnitt.",
+ "project.source": "Quelle: {name}"
 }
