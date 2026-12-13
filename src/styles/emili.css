@@ -574,3 +574,10 @@ tr.is-hidden { display: none; }
 .eg-press__text { color: var(--on-surface-variant); }
 .eg-press__links { display: flex; flex-wrap: wrap; gap: 18px; margin: 14px 0 0; font-size: .92rem; }
 .eg-press__links a { color: var(--primary); }
+
+/* Reconocimiento: fotos de sala de una exposición (rejilla de 4, 2 en móvil) */
+.eg-expofigs { margin: 28px 0 0; }
+.eg-expofigs__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.eg-expofigs__grid img { width: 100%; height: auto; aspect-ratio: 2/3; object-fit: cover; display: block; border-radius: 10px; background: var(--surface-container-high); }
+.eg-expofigs figcaption { font-size: .8rem; color: var(--on-surface-variant); margin-top: 8px; line-height: 1.4; max-width: 760px; }
+@media (max-width: 720px) { .eg-expofigs__grid { grid-template-columns: repeat(2, 1fr); } }

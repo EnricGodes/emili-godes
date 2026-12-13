@@ -13,6 +13,8 @@ const description = t('seo.legado.description');
 // Obra de Godes en «Visions expandides» (CaixaForum Barcelona, 2023): fotograma MNAC 202470
 const vProj = catalog.ambitos.fotografia_artistica.projects.find((p) => p.photos.some((ph) => ph.file.startsWith('202470-000')));
 if (!vProj) throw new Error('Legado: no se encuentra la foto 202470-000 (fotograma de Visions expandides) en Fotografía artística');
+// Fotos de rodaje de Sierra de Teruel en «Jean-Luc Godard. La fraternitat de les metàfores» (La Virreina, 2026)
+const espoirHref = projectPath(lang, 'foto_fija_cine', 'espoir-sierra-de-teruel');
 const visionsHref = projectPath(lang, 'fotografia_artistica', vProj.slug) + '#foto-' + (vProj.photos.findIndex((ph) => ph.file.startsWith('202470-000')) + 1);
 ---
 <Base lang={lang} title={title} description={description} path={pagePath(lang, 'legado').slice(4)} alternates={pageAlternates('legado')} activeNav="legado" ogType="article"
@@ -100,12 +102,22 @@ const visionsHref = projectPath(lang, 'fotografia_artistica', vProj.slug) + '#fo
   <tr data-decade="post"><td>2007</td><td><em>Montjuïc 1915: primera mirada</em></td><td>Arxiu Fotogràfic de Barcelona</td><td set:html={t('legado.141')}></td></tr>
   <tr data-decade="post"><td>2010</td><td><em>Praha Paris Barcelona: modernitat fotogràfica de 1918 a 1948</em></td><td>MNAC, Barcelona</td><td set:html={t('legado.142')}></td></tr>
   <tr data-decade="post"><td>2023</td><td><em>Visions expandides. Fotografia i experimentació</em></td><td>CaixaForum Barcelona</td><td set:html={t('legado.145')}></td></tr>
+  <tr data-decade="post"><td>2026</td><td><em>Jean-Luc Godard. La fraternitat de les metàfores</em></td><td>La Virreina Centre de la Imatge, Barcelona</td><td set:html={t('legado.165')}></td></tr>
   </tbody>
   </table>
   </div>
   <figure class="eg-fig" style="max-width:440px;margin-top:22px">
   <img src="/assets/visions-expandides-2023.jpg" width="900" height="1200" alt={t('legado.147')} loading="lazy" />
   <figcaption><span set:html={t('legado.146')}></span> <a href={visionsHref}>{t('legado.148')}</a></figcaption>
+  </figure>
+  <figure class="eg-expofigs">
+  <div class="eg-expofigs__grid">
+    <img src="/assets/exposicion-godard-2026/01-entrada.jpg" width="667" height="1000" alt={t('legado.167')} loading="lazy" decoding="async" />
+    <img src="/assets/exposicion-godard-2026/02-sala-espoir.jpg" width="667" height="1000" alt={t('legado.168')} loading="lazy" decoding="async" />
+    <img src="/assets/exposicion-godard-2026/03-fotos-rodaje-godes.jpg" width="604" height="1000" alt={t('legado.169')} loading="lazy" decoding="async" />
+    <img src="/assets/exposicion-godard-2026/04-fotogramas.jpg" width="750" height="1000" alt={t('legado.170')} loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span set:html={t('legado.166')}></span> <a href={espoirHref}>{t('legado.171')}</a></figcaption>
   </figure>
   </div>
   <div class="eg-prose eg-mt-lg" set:html={t('legado.002')}></div>
