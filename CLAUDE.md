@@ -5,7 +5,7 @@ Guía para Claude Code en este repositorio.
 ## Qué es
 
 Web pública y multilingüe (es, ca, en, fr, de, it) dedicada al fotógrafo **Emili Godes (1895–1970)**:
-biografía, catálogo de 2.803 fotografías en 258 proyectos, «Una mirada moderna», destacadas, legado,
+biografía, catálogo de 2.896 fotografías en 263 proyectos, «Una mirada moderna», destacadas, legado,
 investigación, créditos, contacto y legales. Producción: **https://emili.godes.org** (Cloudflare Pages).
 Nació como subcarpeta de Godesia (`godesia/frontend/emili-godes`) y en septiembre de 2026 se separó en
 este proyecto independiente. No usa base de datos: la verdad es el Excel + carpetas de fotos.

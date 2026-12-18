@@ -2,7 +2,7 @@
 /**
  * El álbum «La Exposición de la Luz en el Certamen Internacional de Barcelona, 1929-30» (59 fotografías,
  * «Fotografías GODES»), conservado en el archivo de Ángel Arrúe Astiazarán y dado a conocer por el blog
- * «Aquel Ingeniero Arrúe» (2021). Índice: src/data/exposicion-luz-1929.json (títulos originales, en castellano).
+ * «Aquel Ingeniero Arrúe» (2021). Las 59 fotografías se reprodujeron directamente del álbum en dic-2026. Índice: src/data/exposicion-luz-1929.json (títulos originales, en castellano).
  * Mismo patrón que Exposicion1944.astro.
  */
 import Base from '../../layouts/Base.astro';
@@ -13,7 +13,7 @@ import { catalog, useCatalogText, projectPath, photoUrl, thumbUrl, type Photo } 
 import { breadcrumb, article } from '../../lib/schema';
 import entradas from '../../data/exposicion-luz-1929.json';
 
-interface Entrada { n: number; orig: string; ambito?: string; project?: string; file?: string; status: 'id' | 'prob' | 'none' }
+interface Entrada { n: number; sub?: string; orig: string; ambito?: string; project?: string; file?: string; status: 'id' | 'prob' | 'none' }
 interface Props { lang: Lang }
 const { lang } = Astro.props as Props;
 const t = useT(lang);
@@ -33,17 +33,17 @@ const items = (entradas as Entrada[]).map((o) => {
     photo = p?.photos.find((ph) => ph.file === o.file);
     if (!p || !photo) throw new Error(`exposicion-luz-1929.json: no existe ${o.ambito}/${o.project}/${o.file}`);
   }
-  return { o, photo };
+  return { o, photo, label: `${o.n}${o.sub ?? ''}` };
 });
 const located = items.filter((i) => i.photo);
 const serieName = ct.ambitoLabel(SERIE.ambito);
-const viewerPhotos = located.map(({ o, photo }) => ({
-  image: photoUrl(photo!.file), title: `${o.n}. ${o.orig}`, desc: ct.desc(photo!), fecha: photo!.fecha,
+const viewerPhotos = located.map(({ o, photo, label }) => ({
+  image: photoUrl(photo!.file), title: `${label}. ${o.orig}`, desc: ct.desc(photo!), fecha: photo!.fecha,
   lugar: ct.placeLabel(photo!.lugar), categoria: serieName, fondo: ct.fondoLabel(photo!.fondo),
   decada: photo!.decada !== 'sf' ? photo!.decada + 's' : '', orig: photo!.orig, theme: serieName,
   project: { name: t('nav.exposicion_luz'), url: serieHref },
 }));
-const viewerIndex = new Map(located.map((it, i) => [it.o.n, i]));
+const viewerIndex = new Map(located.map((it, i) => [it.label, i]));
 
 const BIBLIO = [
   t('exposicion_luz.019'),
@@ -57,10 +57,10 @@ const BIBLIO = [
 
 const jsonLd = [
   breadcrumb([{ name: t('breadcrumb.home'), url: base }, { name: t('nav.obra'), url: pagePath(lang, 'obra') }, { name: t('nav.exposicion_luz'), url }]),
-  article(lang, { url, headline: title, description, image: A + 'portadilla.jpg' }),
+  article(lang, { url, headline: title, description, image: A + 'album-portadilla.jpg' }),
 ];
 ---
-<Base lang={lang} title={title} description={description} path={url.slice(4)} alternates={pageAlternates('exposicion_luz')} activeNav="obra" ogType="article" ogImage={photoUrl('arrue-1929-16.jpg')} jsonLd={jsonLd}>
+<Base lang={lang} title={title} description={description} path={url.slice(4)} alternates={pageAlternates('exposicion_luz')} activeNav="obra" ogType="article" ogImage={photoUrl('1929-exposicion-luz-16.jpg')} jsonLd={jsonLd}>
   <section class="eg-section">
     <div class="eg-container eg-container--narrow">
       <p class="eg-kicker">{t('exposicion_luz.001')}</p>
@@ -74,9 +74,9 @@ const jsonLd = [
     <div class="eg-container eg-container--narrow">
       <h2 style="font-size:1.6rem">{t('exposicion_luz.005')}</h2>
       <div class="eg-figs">
-        <figure class="eg-fig"><img src={A + 'tapa.jpg'} width="1168" height="793" alt={t('exposicion_luz.006')} loading="lazy" /><figcaption set:html={t('exposicion_luz.006')}></figcaption></figure>
-        <figure class="eg-fig"><img src={A + 'portadilla.jpg'} width="1200" height="787" alt={t('exposicion_luz.007')} loading="lazy" /><figcaption set:html={t('exposicion_luz.007')}></figcaption></figure>
-        <figure class="eg-fig"><img src={A + 'indice.jpg'} width="951" height="704" alt={t('exposicion_luz.008')} loading="lazy" /><figcaption set:html={t('exposicion_luz.008')}></figcaption></figure>
+        <figure class="eg-fig"><img src={A + 'album-tapa.jpg'} width="1400" height="988" alt={t('exposicion_luz.006')} loading="lazy" /><figcaption set:html={t('exposicion_luz.006')}></figcaption></figure>
+        <figure class="eg-fig"><img src={A + 'album-portadilla.jpg'} width="1400" height="989" alt={t('exposicion_luz.007')} loading="lazy" /><figcaption set:html={t('exposicion_luz.007')}></figcaption></figure>
+        <figure class="eg-fig"><img src={A + 'album-indice.jpg'} width="1800" height="1422" alt={t('exposicion_luz.008')} loading="lazy" /><figcaption set:html={t('exposicion_luz.008')}></figcaption></figure>
         <figure class="eg-fig"><img src={A + 'sello.jpg'} width="645" height="643" alt={t('exposicion_luz.009')} loading="lazy" /><figcaption set:html={t('exposicion_luz.009')}></figcaption></figure>
       </div>
       <div class="eg-prose" style="margin-top:20px" set:html={t('exposicion_luz.010')}></div>
@@ -88,17 +88,17 @@ const jsonLd = [
       <h2 style="font-size:1.6rem">{t('exposicion_luz.011')}</h2>
       <p class="eg-note" style="max-width:760px">{t('exposicion_luz.012')}</p>
       <ol class="eg-expo">
-        {items.map(({ o, photo }) => (
+        {items.map(({ o, photo, label }) => (
           <li class:list={['eg-expo__item', `is-${o.status}`]}>
             {photo ? (
-              <button type="button" class="eg-expo__img" data-photo-index={viewerIndex.get(o.n)} aria-label={o.orig}>
+              <button type="button" class="eg-expo__img" data-photo-index={viewerIndex.get(label)} aria-label={`${label}. ${o.orig}`}>
                 <img src={thumbUrl(photo.file)} width={photo.w} height={photo.h} alt={o.orig} loading={o.n < 7 ? 'eager' : 'lazy'} decoding="async" />
               </button>
             ) : (
-              <div class="eg-expo__img eg-expo__img--empty" aria-hidden="true"><span>{o.n}</span></div>
+              <div class="eg-expo__img eg-expo__img--empty" aria-hidden="true"><span>{label}</span></div>
             )}
             <div class="eg-expo__body">
-              <div class="eg-expo__title"><span class="eg-expo__n">{o.n}</span> {o.orig}</div>
+              <div class="eg-expo__title"><span class="eg-expo__n">{label}</span> {o.orig}</div>
               {o.status === 'none' && <span class="eg-expo__status is-none">{t('exposicion_luz.013')}</span>}
             </div>
           </li>
