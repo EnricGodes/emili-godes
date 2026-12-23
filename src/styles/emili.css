@@ -571,6 +571,9 @@ tr.is-hidden { display: none; }
 .eg-press:last-of-type { border-bottom: 0; margin-bottom: 0; }
 .eg-press__media { display: block; border-radius: 12px; overflow: hidden; background: var(--surface-container-high); }
 .eg-press__media img, .eg-press__media video { width: 100%; height: auto; display: block; aspect-ratio: 16/9; }
+/* Recorte de la publicación original: entero, sin reencuadrar, sobre un fondo como de mesa */
+.eg-press__media--clip { padding: 24px; }
+.eg-press__media.eg-press__media--clip img { width: auto; max-width: 100%; max-height: 640px; margin: 0 auto; aspect-ratio: auto; background: #fff; box-shadow: 0 3px 16px rgba(0,0,0,.22); }
 .eg-press__meta { margin: 16px 0 4px; font-size: .82rem; letter-spacing: .04em; text-transform: uppercase; color: var(--secondary); }
 .eg-press__title { font-size: 1.5rem; margin: 0 0 10px; }
 .eg-press__text { color: var(--on-surface-variant); }
