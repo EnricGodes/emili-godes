@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 07:09:24",
+ "generated_at": "2026-12-23 17:06:35",
  "ambito_order": [
   "foto_fija_cine",
   "fotografia_industrial",
@@ -2079,7 +2079,7 @@
    ]
   },
   "fotografia_artistica": {
-   "count": 192,
+   "count": 194,
    "decades": [
     "1920",
     "1930",
@@ -2092,7 +2092,8 @@
     "iefc",
     "mnac",
     "museo-reina-sofia",
-    "museo-universidad-de-navarra"
+    "museo-universidad-de-navarra",
+    "revista-san-jorge"
    ],
    "projects": [
     {
@@ -3357,7 +3358,7 @@
        "file": "202472-000_072435.jpg",
        "w": 1000,
        "h": 747,
-       "desc": "ecf92a2a05eb",
+       "desc": "e407eae963ff",
        "fecha": "1930",
        "lugar": "place.e102c5c7f736",
        "categoria": "fotografia_artistica",
@@ -3562,6 +3563,123 @@
      ]
     },
     {
+     "slug": "saltamontes",
+     "name": "project.fotografia_artistica.saltamontes",
+     "lugar": "place.e102c5c7f736",
+     "fecha": "1930",
+     "year": 1930,
+     "decada": "1930",
+     "count": 4,
+     "cover": "202350-000_011026.jpg",
+     "fondos": [
+      "mnac",
+      "museo-universidad-de-navarra",
+      "revista-san-jorge"
+     ],
+     "photos": [
+      {
+       "orig": "202350-000_011026.jpg",
+       "file": "202350-000_011026.jpg",
+       "w": 1000,
+       "h": 644,
+       "desc": "1125cb00e24c",
+       "fecha": "1930",
+       "lugar": "place.e102c5c7f736",
+       "categoria": "fotografia_artistica",
+       "fondo": "mnac",
+       "decada": "1930"
+      },
+      {
+       "orig": "202351-000_011027.jpg",
+       "file": "202351-000_011027.jpg",
+       "w": 773,
+       "h": 1000,
+       "desc": "81947a391ec6",
+       "fecha": "1930",
+       "lugar": "place.e102c5c7f736",
+       "categoria": "fotografia_artistica",
+       "fondo": "mnac",
+       "decada": "1930"
+      },
+      {
+       "orig": "33_6512_saltamontes.jpg",
+       "file": "33_6512_saltamontes.jpg",
+       "w": 709,
+       "h": 547,
+       "desc": "25753209c61f",
+       "fecha": "1930",
+       "lugar": "",
+       "categoria": "fotografia_artistica",
+       "fondo": "museo-universidad-de-navarra",
+       "decada": "1930"
+      },
+      {
+       "orig": "sanjorge1963-32-saltamontes.jpg",
+       "file": "sanjorge1963-32-saltamontes.jpg",
+       "w": 634,
+       "h": 1000,
+       "desc": "d8dfd4b7d5e8",
+       "fecha": "1930",
+       "lugar": "",
+       "categoria": "fotografia_artistica",
+       "fondo": "revista-san-jorge",
+       "decada": "1930"
+      }
+     ]
+    },
+    {
+     "slug": "papallona",
+     "name": "project.fotografia_artistica.papallona",
+     "lugar": "place.3a7651760ada",
+     "fecha": "1930",
+     "year": 1930,
+     "decada": "1930",
+     "count": 3,
+     "cover": "202490-000_011056.jpg",
+     "fondos": [
+      "mnac",
+      "revista-san-jorge"
+     ],
+     "photos": [
+      {
+       "orig": "202490-000_011056.jpg",
+       "file": "202490-000_011056.jpg",
+       "w": 1000,
+       "h": 747,
+       "desc": "2148144ba8a9",
+       "fecha": "1930",
+       "lugar": "place.e102c5c7f736",
+       "categoria": "fotografia_artistica",
+       "fondo": "mnac",
+       "decada": "1930"
+      },
+      {
+       "orig": "202493-000_011059.jpg",
+       "file": "202493-000_011059.jpg",
+       "w": 1000,
+       "h": 663,
+       "desc": "2400025c17ee",
+       "fecha": "1930",
+       "lugar": "place.3a7651760ada",
+       "categoria": "fotografia_artistica",
+       "fondo": "mnac",
+       "decada": "1930"
+      },
+      {
+       "orig": "sanjorge1963-33-mariposa.jpg",
+       "file": "sanjorge1963-33-mariposa.jpg",
+       "w": 649,
+       "h": 1000,
+       "desc": "9aa18ad13fa7",
+       "fecha": "1930",
+       "lugar": "",
+       "categoria": "fotografia_artistica",
+       "fondo": "revista-san-jorge",
+       "decada": "1930"
+      }
+     ]
+    },
+    {
      "slug": "cactus",
      "name": "project.fotografia_artistica.cactus",
      "lugar": "place.e102c5c7f736",
@@ -3666,58 +3784,6 @@
      ]
     },
     {
-     "slug": "saltamontes",
-     "name": "project.fotografia_artistica.saltamontes",
-     "lugar": "place.e102c5c7f736",
-     "fecha": "1930",
-     "year": 1930,
-     "decada": "1930",
-     "count": 3,
-     "cover": "202350-000_011026.jpg",
-     "fondos": [
-      "mnac",
-      "museo-universidad-de-navarra"
-     ],
-     "photos": [
-      {
-       "orig": "202350-000_011026.jpg",
-       "file": "202350-000_011026.jpg",
-       "w": 1000,
-       "h": 644,
-       "desc": "1125cb00e24c",
-       "fecha": "1930",
-       "lugar": "place.e102c5c7f736",
-       "categoria": "fotografia_artistica",
-       "fondo": "mnac",
-       "decada": "1930"
-      },
-      {
-       "orig": "202351-000_011027.jpg",
-       "file": "202351-000_011027.jpg",
-       "w": 773,
-       "h": 1000,
-       "desc": "3da0b71e85a9",
-       "fecha": "1930",
-       "lugar": "place.e102c5c7f736",
-       "categoria": "fotografia_artistica",
-       "fondo": "mnac",
-       "decada": "1930"
-      },
-      {
-       "orig": "33_6512_saltamontes.jpg",
-       "file": "33_6512_saltamontes.jpg",
-       "w": 709,
-       "h": 547,
-       "desc": "1083df710fdc",
-       "fecha": "1930",
-       "lugar": "",
-       "categoria": "fotografia_artistica",
-       "fondo": "museo-universidad-de-navarra",
-       "decada": "1930"
-      }
-     ]
-    },
-    {
      "slug": "piano",
      "name": "project.fotografia_artistica.piano",
      "lugar": "place.43e8e3fdae11",
@@ -3753,45 +3819,6 @@
        "categoria": "fotografia_artistica",
        "fondo": "iefc",
        "decada": "1940"
-      }
-     ]
-    },
-    {
-     "slug": "papallona",
-     "name": "project.fotografia_artistica.papallona",
-     "lugar": "place.3a7651760ada",
-     "fecha": "1930",
-     "year": 1930,
-     "decada": "1930",
-     "count": 2,
-     "cover": "202490-000_011056.jpg",
-     "fondos": [
-      "mnac"
-     ],
-     "photos": [
-      {
-       "orig": "202490-000_011056.jpg",
-       "file": "202490-000_011056.jpg",
-       "w": 1000,
-       "h": 747,
-       "desc": "2148144ba8a9",
-       "fecha": "1930",
-       "lugar": "place.e102c5c7f736",
-       "categoria": "fotografia_artistica",
-       "fondo": "mnac",
-       "decada": "1930"
-      },
-      {
-       "orig": "202493-000_011059.jpg",
-       "file": "202493-000_011059.jpg",
-       "w": 1000,
-       "h": 663,
-       "desc": "2400025c17ee",
-       "fecha": "1930",
-       "lugar": "place.3a7651760ada",
-       "categoria": "fotografia_artistica",
-       "fondo": "mnac",
-       "decada": "1930"
       }
      ]
     },
@@ -4350,7 +4377,7 @@
        "file": "202117-000_020902.jpg",
        "w": 1000,
        "h": 750,
-       "desc": "123f61be9f08",
+       "desc": "0994d05b276a",
        "fecha": "1930",
        "lugar": "place.e102c5c7f736",
        "categoria": "fotografia_artistica",
@@ -4809,7 +4836,7 @@
        "file": "01_6513_arana.jpg",
        "w": 709,
        "h": 434,
-       "desc": "5984550b4cc6",
+       "desc": "241e88e5f18c",
        "fecha": "1930",
        "lugar": "",
        "categoria": "fotografia_artistica",
@@ -5268,7 +5295,7 @@
        "file": "Sindreu_Libelula_c1930.jpg",
        "w": 574,
        "h": 381,
-       "desc": "25b36de9b8a3",
+       "desc": "f6210e9e2c7e",
        "fecha": "c. 1930",
        "lugar": "",
        "categoria": "fotografia_artistica",
@@ -5295,7 +5322,7 @@
        "file": "Sindreu_Lagarto_c1930.jpg",
        "w": 567,
        "h": 363,
-       "desc": "d6fadfc402e1",
+       "desc": "dd9b646d5b15",
        "fecha": "c. 1930",
        "lugar": "",
        "categoria": "fotografia_artistica",
@@ -5349,7 +5376,7 @@
        "file": "expo1944-05-salamanquesa.jpg",
        "w": 1000,
        "h": 742,
-       "desc": "8429abf09749",
+       "desc": "1eb1baf4f88c",
        "fecha": "1930",
        "lugar": "",
        "categoria": "fotografia_artistica",
@@ -5376,7 +5403,7 @@
        "file": "expo1944-07-hormiga.jpg",
        "w": 1000,
        "h": 782,
-       "desc": "af4b6cf1035a",
+       "desc": "581b97f9e41e",
        "fecha": "1930",
        "lugar": "",
        "categoria": "fotografia_artistica",
@@ -38882,7 +38909,8 @@
   "legado-max-aub-filmoteca-de-valencia",
   "museo-reina-sofia",
   "arxiu-fotografic-de-barcelona",
-  "coleccion-carles-sindreu"
+  "coleccion-carles-sindreu",
+  "revista-san-jorge"
  ],
- "total": 2896
+ "total": 2898
 }

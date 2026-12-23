@@ -69,6 +69,7 @@ FOLDER = {
     "Museo Universidad de Navarra": ["Museo Universidad de Navarra/imagenes"],
     "Arxiu Fotogràfic de Barcelona": ["Arxiu Fotogràfic de Barcelona"],
     "Colección Carles Sindreu": ["Coleccion Carles Sindreu"],
+    "Revista San Jorge": ["Revista San Jorge"],
     "Archivo Ángel Arrúe Astiazarán": ["Archivo Angel Arrue"],
     "Legado Max Aub - Filmoteca de Valencia": ["Legado Max Aub"],
 }

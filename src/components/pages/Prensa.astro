@@ -18,6 +18,8 @@ const url = pagePath(lang, 'prensa');
 const title = t('seo.prensa.title');
 const description = t('seo.prensa.description');
 const A = '/assets/prensa/';
+const saltamontesHref = projectPath(lang, 'fotografia_artistica', 'saltamontes');
+const mariposaHref = projectPath(lang, 'fotografia_artistica', 'papallona');
 const cordobaHref = projectPath(lang, 'fotografia_artistica', 'sin-titulo-cordoba');
 
 const videoLd = {
@@ -87,6 +89,19 @@ const jsonLd = [
           <a href="https://www.3cat.cat/3cat/fotografia-gastronomica/video/3911950/" rel="noopener" target="_blank">{t('prensa.3cat.link')} ↗</a>
         </p>
         <p class="eg-note">{t('prensa.3cat.credit')}</p>
+      </article>
+
+      <article class="eg-press">
+        <a class="eg-press__media" href={saltamontesHref}>
+          <img src={A + 'sanjorge-1963-hormiga.jpg'} width="1000" height="563" alt={t('prensa.sanjorge.alt')} loading="lazy" />
+        </a>
+        <p class="eg-press__meta">{t('prensa.sanjorge.meta')}</p>
+        <h2 class="eg-press__title">{t('prensa.sanjorge.title')}</h2>
+        <div class="eg-press__text" set:html={t('prensa.sanjorge.text')}></div>
+        <p class="eg-press__links">
+          <a href={saltamontesHref}>{t('prensa.sanjorge.link')} →</a>
+          <a href={mariposaHref}>{t('prensa.sanjorge.link2')} →</a>
+        </p>
       </article>
 
       <div class="eg-related">
