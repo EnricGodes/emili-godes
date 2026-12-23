@@ -50,8 +50,20 @@ const jsonLd = [
   <section class="eg-section eg-section--tint">
     <div class="eg-container eg-container--narrow">
       <article class="eg-press">
+        <a class="eg-press__media" href="https://diarieljardi.cat/web-obra-emili-godes-el-fotograf-que-revelava-a-sant-gervasi/" rel="noopener" target="_blank">
+          <img src={A + 'eljardi-2026-laboratorio.jpg'} width="1024" height="576" alt={t('prensa.eljardi.alt')} loading="eager" />
+        </a>
+        <p class="eg-press__meta">{t('prensa.eljardi.meta')}</p>
+        <h2 class="eg-press__title">{t('prensa.eljardi.title')}</h2>
+        <div class="eg-press__text" set:html={t('prensa.eljardi.text')}></div>
+        <p class="eg-press__links">
+          <a href="https://diarieljardi.cat/web-obra-emili-godes-el-fotograf-que-revelava-a-sant-gervasi/" rel="noopener" target="_blank">{t('prensa.eljardi.link')} ↗</a>
+        </p>
+      </article>
+
+      <article class="eg-press">
         <a class="eg-press__media" href="https://cordopolis.eldiario.es/cordoba-hoy/sociedad/imagenes-cordoba-fotografo-tomo-siglo-ahora-muestran-golpe-clic_3_13726677.html" rel="noopener" target="_blank">
-          <img src={A + 'cordopolis-2026-cordoba-1927.jpg'} width="1200" height="675" alt={t('prensa.cordopolis.alt')} loading="eager" />
+          <img src={A + 'cordopolis-2026-cordoba-1927.jpg'} width="1200" height="675" alt={t('prensa.cordopolis.alt')} loading="lazy" />
         </a>
         <p class="eg-press__meta">{t('prensa.cordopolis.meta')}</p>
         <h2 class="eg-press__title">{t('prensa.cordopolis.title')}</h2>
