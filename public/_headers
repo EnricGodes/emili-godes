@@ -12,6 +12,9 @@
   Cache-Control: public, max-age=604800
 /data/*
   Cache-Control: public, max-age=3600
+# Artículos de terceros: se pueden leer, pero no compiten en Google con el original
+/assets/prensa/*.pdf
+  X-Robots-Tag: noindex
 # Copias en *.pages.dev (producción y previews): fuera de Google; la canónica es emili.godes.org
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
